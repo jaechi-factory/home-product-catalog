@@ -65,15 +65,30 @@ footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--grey-200)
   nav,.search,.back { display:none; }
   article { break-inside:avoid; }
 }
+
+.product-card { padding:16px; }
+.product-card.has-photo { display:grid; grid-template-columns:minmax(0, 208px) minmax(0, 1fr); gap:20px; align-items:start; }
+.product-card figure { min-width:0; margin:0; }
+.product-photo { display:flex; align-items:center; justify-content:center; aspect-ratio:1; background:var(--white); border:1px solid var(--grey-200); border-radius:8px; overflow:hidden; }
+.product-photo img { display:block; width:100%; height:100%; object-fit:contain; }
+.product-card figcaption { color:var(--grey-700); font-size:var(--t7); margin-top:4px; }
+.product-copy { min-width:0; }
+.product-card .item-link {font-weight:var(--fw-medium);}
+@media (max-width:540px) {
+  .product-card { padding:12px; }
+  .product-card.has-photo { grid-template-columns:minmax(0, 34%) minmax(0, 1fr); gap:12px; }
+  .product-card h3 { font-size:var(--t5); }
+  .product-card .info { font-size:var(--t6); margin-top:8px; }
+}
 </style>
 </head>
 <body>
 <main id="top">
   <header>
     <h1>살 것과 인테리어 제품 정리</h1>
-    <p class="lead">가구, 조명, 수전 등 16가지 유형에서 224개 항목을 찾아볼 수 있어요.</p>
+    <p class="lead">가구, 조명, 수전 등 15가지 유형에서 192개 항목을 찾아볼 수 있어요.</p>
     <div class="intro">
-      <p>가격과 배송비는 저장 당시 화면 기준이에요.</p>
+      <p>사진을 누르면 크게 볼 수 있어요. 가격과 배송비는 저장 당시 화면 기준이에요.</p>
     </div>
   </header>
   <div class="search" hidden>
@@ -81,8 +96,7 @@ footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--grey-200)
     <input id="query" type="search" placeholder="업체명, 제품명, 품번, 소재" autocomplete="off">
     <p id="results" role="status"></p>
   </div>
-  <nav aria-label="제품 유형"><a href="#sofas">소파·라운지<span>29</span></a>
-<a href="#tables-chairs">식탁·책상·의자<span>25</span></a>
+  <nav aria-label="제품 유형"><a href="#tables-chairs">식탁·책상·의자<span>24</span></a>
 <a href="#storage">수납·선반<span>41</span></a>
 <a href="#lighting">조명<span>11</span></a>
 <a href="#electrical">전기·스마트홈<span>14</span></a>
@@ -91,973 +105,461 @@ footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--grey-200)
 <a href="#kitchen">주방·식기<span>11</span></a>
 <a href="#decor">생활소품·패브릭<span>13</span></a>
 <a href="#plants">식물·화분<span>8</span></a>
-<a href="#rooms">공간·배치 참고<span>19</span></a>
+<a href="#rooms">공간·배치 참고<span>17</span></a>
 <a href="#tech">전자·오디오·촬영<span>6</span></a>
 <a href="#fashion">패션·가방<span>7</span></a>
 <a href="#tools">공구·문구<span>3</span></a>
 <a href="#food">식품<span>4</span></a>
 <a href="#leisure">취미·여가<span>1</span></a></nav>
-  <div id="catalog"><section id="sofas" data-category="소파·라운지" aria-labelledby="sofas-title">
-    <div class="section-head"><h2 id="sofas-title">소파·라운지</h2><p class="count">29개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>가죽 소파</h3><p class="company">MAIG MATI</p></div>
-    <p class="info">갈색 가죽과 가는 다리가 보이는 소파 광고. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>청담·분당 쇼룸 소파</h3><p class="company">카레클린트</p></div>
-    <p class="info">가죽 소파 중심의 클리어런스 광고. 화면에는 최대 70%로 적혀 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Homme Sofa</h3><p class="company">바이헤이데이 BYHEYDEY</p></div>
-    <p class="info">촘촘한 퀼팅을 적용한 낮은 소파. 광고에 Austen 06 데이베드도 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>1인 소파</h3><p class="company">알로소 Alloso</p></div>
-    <p class="info">검정 가죽처럼 보이는 1인 소파. TTRS 성수 팝업 광고에 9/29까지로 적혀 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>브라운 모듈 소파</h3><p class="company">잭슨카멜레온 Jackson Chameleon</p></div>
-    <p class="info">광고에 브라운 소파와 그린 계열 패브릭이 함께 보여요. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>PEN13B 3.5인 소파</h3><p class="company">도이치 DOICH</p></div>
-    <p class="price">4,900,000원</p><p class="info">폭 2.5m, 화면에 블랙·브라운 옵션.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>JC701 Sofa</h3><p class="company">카레클린트 KAARE KLINT</p></div>
-    <p class="price">화면 할인가 1,263,000원</p><p class="info">JC Series / New One. 화면 정상가 1,330,000원, 5% 할인 표기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>브라운 소파</h3><p class="company">펠리토 Pellito</p></div>
-    <p class="info">브라운 소파에 직선형 팔걸이와 쿠션이 보이는 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>MULTI 소파</h3><p class="company">바이헤이데이 BYHEYDEY</p></div>
-    <p class="info">갈색 계열 소파와 금속 다리가 보이는 영상. Homme와 다른 모델.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>ASEL 소파</h3><p class="company">세레스홈 CERESHOME</p></div>
-    <p class="info">밝은 톤의 낮고 넓은 소파.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>BON 소파</h3><p class="company">플랫포인트 Flat Point</p></div>
-    <p class="info">밝은 톤의 소파. 같은 영상의 Nendy·Rond와 다른 모델.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>JACOB 제이콥 가죽 소파</h3><p class="company">바이리네 BEI LIGNE</p></div>
-    <p class="info">영상 자막과 브랜드의 제이콥 가죽 소파 소개에서 모델명을 확인했어요. 영상 속 세부 구성은 확인이 필요해요.</p><a class="item-link" href="https://m.beiligne.com/article/review/4/6180/" rel="noreferrer">관련 페이지 · m.beiligne.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>OUI 소파</h3><p class="company">MAIG MATI</p></div>
-    <p class="price">영상 언급 380만원대</p><p class="info">폭과 모듈 구성이 여러 가지예요. 영상 속 구성은 확인이 필요해요.</p><a class="item-link" href="https://www.maigmati.com/oui" rel="noreferrer">관련 페이지 · maigmati.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>PEN13 소파</h3><p class="company">도이치 DOICH</p></div>
-    <p class="info">영상에서 PEN13으로 소개돼요. 판매 페이지의 PEN13B와 동일 구성인지는 확인되지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>EBEN 소파</h3><p class="company">세레스홈 CERESHOME</p></div>
-    <p class="info">파란색 계열의 낮은 모듈 소파.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>NENDY 소파</h3><p class="company">플랫포인트 Flat Point</p></div>
-    <p class="info">영상에서 3~4인용 기준을 언급해요. 직선형 모듈 구성.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>TERRA 소파</h3><p class="company">시스디자인 sys design</p></div>
-    <p class="info">올리브 톤의 소파. 영상에 구체 가격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>DEED SLIM 가죽 소파</h3><p class="company">비아인키노 WEKino</p></div>
-    <p class="info">영상에서 낮은 블랙 소파로 소개돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>TARTAN 소파</h3><p class="company">잭슨카멜레온 Jackson Chameleon</p></div>
-    <p class="price">영상 언급 500만원대</p><p class="info">영상에는 브라운 조합이 나와요. 공식 라인업에 패브릭과 가죽 옵션이 따로 있어요.</p><a class="item-link" href="https://jacksonchameleon.co.kr/product/list.html?cate_no=108" rel="noreferrer">관련 페이지 · jacksonchameleon.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>PEN11 소파</h3><p class="company">도이치 DOICH</p></div>
-    <p class="info">브라운 톤 가죽처럼 보이는 소파. 같은 글의 PEN13·PEN13B와 모델 표기가 달라요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>ROND 소파</h3><p class="company">플랫포인트 Flat Point</p></div>
-    <p class="info">밝은 색의 둥근 쿠션과 부드러운 실루엣.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>VOID 소파</h3><p class="company">비아인키노 WEKino</p></div>
-    <p class="info">선명한 녹색의 조형적인 소파.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>INK 소파</h3><p class="company">잭슨카멜레온 Jackson Chameleon</p></div>
-    <p class="info">밝은 톤의 낮고 긴 곡선형 소파.</p><a class="item-link" href="https://jacksonchameleon.co.kr/product/list.html?cate_no=108" rel="noreferrer">관련 페이지 · jacksonchameleon.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>PEBBLE 소파</h3><p class="company">잭슨카멜레온 Jackson Chameleon</p></div>
-    <p class="info">둥근 모양의 모듈형 소파. 공식 라인업에 패브릭·가죽 옵션이 있어요.</p><a class="item-link" href="https://jacksonchameleon.co.kr/product/list.html?cate_no=108" rel="noreferrer">관련 페이지 · jacksonchameleon.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>DOUGH 소파</h3><p class="company">잭슨카멜레온 Jackson Chameleon</p></div>
-    <p class="price">영상 언급 가죽 400만원대</p><p class="info">볼록한 형태의 모듈형 소파. 영상의 가죽 구성 가격이며 공식 라인업은 소재·모듈에 따라 구성이 달라요.</p><a class="item-link" href="https://jacksonchameleon.co.kr/product/list.html?cate_no=108" rel="noreferrer">관련 페이지 · jacksonchameleon.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>ALTER 소파 · 가죽</h3><p class="company">무니토 MUNITO</p></div>
-    <p class="info">공식 페이지의 ‘알터’로 표기를 맞췄어요. 브라운 톤의 낮은 소파가 영상에 나와요.</p><a class="item-link" href="https://munito.co.kr/product/alter-sofa-leather/2444" rel="noreferrer">관련 페이지 · munito.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>FRKT 소파</h3><p class="company">프락트 FRKT</p></div>
-    <p class="price">영상 표기 1,095,500원</p><p class="info">갈색 계열의 골이 있는 낮은 소파. 영상에 AI 콘텐츠 표시가 있어 실제 제품의 모델과 사진 속 구성이 일치하는지 확인이 필요해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>빈티지 가죽 소파</h3><p class="company">도이치 DOICH</p></div>
-    <p class="info">검색 이미지에 검정과 브라운 소파가 각각 보입니다. 사진만으로 두 모델을 특정하기 어려워요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>VOLTAIRE</h3><p class="company">LVIC</p></div>
-    <p class="price">8,492,000원</p><p class="info">캡처 정상가 9,650,000원, 12% 할인. 버건디 색상 가죽 소파가 화면에 보여요.</p>
-  </article></div>
-    <a class="back" href="#top">목록 위로</a>
-  </section>
+  <div id="catalog">
 <section id="tables-chairs" data-category="식탁·책상·의자" aria-labelledby="tables-chairs-title">
-    <div class="section-head"><h2 id="tables-chairs-title">식탁·책상·의자</h2><p class="count">25개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>Vino 다이닝 테이블</h3><p class="company">헨지디자인 Henzydesign</p></div>
-    <p class="info">레드는 세라믹 상판으로 소개돼요. 샌드 베이지 제품에는 블랙 오크 표기가 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>쿠르보 테이블 07 월넛</h3><p class="company">찰스퍼니처 CHALS</p></div>
-    <p class="price">원목 1,680,000원 · 세라믹 1,840,000원</p><p class="info">화면의 20% 할인 가격. 정상가 원목 2,100,000원, 세라믹 2,300,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>쿠르보 테이블 08 월넛</h3><p class="company">찰스퍼니처 CHALS</p></div>
-    <p class="price">원목 1,200,000원 · 세라믹 1,480,000원</p><p class="info">화면의 20% 할인 가격. 정상가 원목 1,500,000원, 세라믹 1,850,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 테이블·벤치·수납 가구</h3><p class="company">Oakun Studio</p></div>
-    <p class="info">브랜드 포트폴리오. 목재 상판과 슬림한 프레임이 보이는 가구 모음.</p><a class="item-link" href="https://oakunstudio.co.kr/" rel="noreferrer">관련 페이지 · oakunstudio.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Dining Table 02 날개형</h3><p class="company">스탠다드에이 Standard.a · 캡처 판매처 오늘의집</p></div>
-    <p class="price">3,410,000원</p><p class="info">화면 배송비 50,000원. 업체 프로필에서 서교 쇼룸과 테이블·체어 라인도 확인돼요.</p><a class="item-link" href="https://linktr.ee/STANDARDa" rel="noreferrer">관련 페이지 · linktr.ee</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Dining Table 03</h3><p class="company">스탠다드에이 Standard.a</p></div>
-    <p class="price">가격비교 화면 최저 1,870,000원</p><p class="info">화면 배송비 30,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Round Table 05</h3><p class="company">스탠다드에이 Standard.a</p></div>
-    <p class="price">가격비교 화면 최저 1,650,000원</p><p class="info">화면 배송비 30,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>곡선형 거실 테이블</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">둥근 모서리의 나무 상판과 어두운 중앙 받침이 보이는 낮은 테이블.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>바르셀로나 사각 좌식 테이블</h3><p class="company">백수공간 · 판매처</p></div>
-    <p class="price">할인가 280,000원</p><p class="info">90×90cm. 캡처 정상가 500,000원, 배송 50,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>에이프릴 체어</h3><p class="company">큰바다가구점 · 판매처</p></div>
-    <p class="price">99,200원</p><p class="info">실리콘 레더와 스테인리스 프레임 표기. 캡처 정상가 160,000원, 배송은 착불 20,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>아카시아 원목 식탁·빈티지 책상</h3><p class="company">큰바다가구점 · 판매처</p></div>
-    <p class="price">재고정리 176,000원</p><p class="info">캡처 정상가 440,000원, 배송 30,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>JC903 Table</h3><p class="company">카레클린트 KAARE KLINT</p></div>
-    <p class="price">화면 할인가 589,000원</p><p class="info">JC Series / New One. 화면 정상가 620,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>307 테이블 1900</h3><p class="company">카레클린트 · 당근 중고</p></div>
-    <p class="price">635,000원</p><p class="info">1900 사이즈. 판매 글에 원목 갈라짐과 스크래치, 사용감이 명시돼 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>매립형 지문 잠금장치가 적용된 데스크</h3><p class="company">Odd Train</p></div>
-    <p class="info">검정 매립형 잠금장치가 적용된 서재·오피스용 책상. 게시물은 서류와 소지품 보관을 설명해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>이지체어</h3><p class="company">PLATZ 플라츠</p></div>
-    <p class="info">금속 파이프 프레임에 브라운 쿠션을 얹은 의자.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Tansy Table · Drawers Type</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
-    <p class="info">광고 화면의 서랍형 테이블. 검은 상판과 목재 수납 베이스가 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>테이블·공간 맞춤 제작</h3><p class="company">TTP Tabletop</p></div>
-    <p class="info">얇은 상판과 금속 다리 테이블이 보이며, 가구 설계·제작과 인테리어 시공을 안내해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>오테카 원목 책상·식탁 1200</h3><p class="company">당근 중고 · 제조사 표기 없음</p></div>
-    <p class="price">90,000원</p><p class="info">월넛브라운, 가로 1200 표기. 캡처 당시 바로구매 추가 비용 약 6,980원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>UFO 사이드 테이블</h3><p class="company">피콕서울 PICOK SEOUL</p></div>
-    <p class="price">313,200원</p><p class="info">캡처 정상가 348,000원, 10% 할인. 원형 상판과 원뿔 받침이 보이는 사이드 테이블.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>낮은 식탁 검색 참고</h3><p class="company">한샘몰 · HENNING 등 검색 결과</p></div>
-    <p class="info">검정 타원형 식탁과 여러 게시물이 이어지는 화면이라 대표 검정 식탁의 제조사·제품은 확인이 필요해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>낮은 식탁·다인용 맞춤 테이블</h3><p class="company">디엘로 DEELLO</p></div>
-    <p class="info">형태와 색을 고르는 테이블 광고. 본문 태그에는 8~10인용 식탁이 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 프레임 다이닝 암체어</h3><p class="company">브릭나인 Brick9</p></div>
-    <p class="info">밝은 좌판이 있는 나무 암체어 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>스완 체어</h3><p class="company">세레스홈 CERESHOME</p></div>
-    <p class="info">검은 곡선형 라운지 의자.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>1000 Circle Wood Edge Table</h3><p class="company">TTP Tabletop</p></div>
-    <p class="info">1,000×1,000×740mm. 민트 상판, 오크 색 테두리, 오크 원목 다리. 디자인·색상·사이즈 변경이 가능한 주문 제작 표기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Curve Chair</h3><p class="company">Poliform 폴리폼</p></div>
-    <p class="info">Paul Conrad Architects 프로젝트에 배치된 의자 사례. 어두운 의자와 낮은 등받이, 벽 조명 구성이 보입니다.</p>
-  </article></div>
+    <div class="section-head"><h2 id="tables-chairs-title">식탁·책상·의자</h2><p class="count">24개</p></div>
+    <div class="cards"><article class="product-card has-photo" data-item="006"><figure><a class="product-photo" href="assets/p006.webp" target="_blank" rel="noopener noreferrer" aria-label="Vino 다이닝 테이블 사진 크게 보기"><img src="assets/p006.webp" alt="Vino 다이닝 테이블" width="720" height="312" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Vino 다이닝 테이블</h3><p class="company">헨지디자인 Henzydesign</p></div>
+    <p class="info">레드는 세라믹 상판으로 소개돼요. 샌드 베이지 제품에는 블랙 오크 표기가 있어요.</p><a class="item-link" href="https://www.henzy.co.kr/category/table/27/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="012"><figure><a class="product-photo" href="assets/p012.webp" target="_blank" rel="noopener noreferrer" aria-label="쿠르보 07 원목 월넛 상품 사진 사진 크게 보기"><img src="assets/p012.webp" alt="쿠르보 07 원목 월넛 상품 사진" width="600" height="600" loading="lazy" decoding="async"></a><figcaption>쿠르보 07 원목 월넛 상품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>쿠르보 테이블 07 월넛</h3><p class="company">찰스퍼니처 CHALS</p></div>
+    <p class="price">원목 1,680,000원 · 세라믹 1,840,000원</p><p class="info">화면의 20% 할인 가격. 정상가 원목 2,100,000원, 세라믹 2,300,000원.</p><a class="item-link" href="https://www.chals.co.kr/product/%EC%BF%A0%EB%A5%B4%EB%B3%B4-%ED%85%8C%EC%9D%B4%EB%B8%94-07-%EC%9B%90%EB%AA%A9-%EC%9B%94%EB%84%9B/7644/" target="_blank" rel="noopener noreferrer">원목형 공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="013"><figure><a class="product-photo" href="assets/p013.webp" target="_blank" rel="noopener noreferrer" aria-label="쿠르보 테이블 08 월넛 사진 크게 보기"><img src="assets/p013.webp" alt="쿠르보 테이블 08 월넛" width="566" height="562" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>쿠르보 테이블 08 월넛</h3><p class="company">찰스퍼니처 CHALS</p></div>
+    <p class="price">원목 1,200,000원 · 세라믹 1,480,000원</p><p class="info">화면의 20% 할인 가격. 정상가 원목 1,500,000원, 세라믹 1,850,000원.</p><a class="item-link" href="https://chals.co.kr/product/%EC%BF%A0%EB%A5%B4%EB%B3%B4-%ED%85%8C%EC%9D%B4%EB%B8%94-08-%EC%9B%90%EB%AA%A9-%EC%9B%94%EB%84%9B/7643/category/583/display/1/" target="_blank" rel="noopener noreferrer">원목형 공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="039"><figure><a class="product-photo" href="assets/p039.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 테이블·벤치·수납 가구 사진 크게 보기"><img src="assets/p039.webp" alt="목재 테이블·벤치·수납 가구" width="662" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 테이블·벤치·수납 가구</h3><p class="company">Oakun Studio</p></div>
+    <p class="info">브랜드 포트폴리오. 목재 상판과 슬림한 프레임이 보이는 가구 모음.</p><a class="item-link" href="https://oakunstudio.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="044"><figure><a class="product-photo" href="assets/p044.webp" target="_blank" rel="noopener noreferrer" aria-label="Dining Table 02 날개형 사진 크게 보기"><img src="assets/p044.webp" alt="Dining Table 02 날개형" width="377" height="384" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Dining Table 02 날개형</h3><p class="company">스탠다드에이 Standard.a · 캡처 판매처 오늘의집</p></div>
+    <p class="price">3,410,000원</p><p class="info">화면 배송비 50,000원. 업체 프로필에서 서교 쇼룸과 테이블·체어 라인도 확인돼요.</p><a class="item-link" href="https://www.standarda-shop.co.kr/table" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="045"><figure><a class="product-photo" href="assets/p045.webp" target="_blank" rel="noopener noreferrer" aria-label="Dining Table 03 사진 크게 보기"><img src="assets/p045.webp" alt="Dining Table 03" width="377" height="384" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Dining Table 03</h3><p class="company">스탠다드에이 Standard.a</p></div>
+    <p class="price">가격비교 화면 최저 1,870,000원</p><p class="info">화면 배송비 30,000원.</p><a class="item-link" href="https://www.standarda-shop.co.kr/all/?idx=165" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="046"><figure><a class="product-photo" href="assets/p046.webp" target="_blank" rel="noopener noreferrer" aria-label="Round Table 05 사진 크게 보기"><img src="assets/p046.webp" alt="Round Table 05" width="377" height="384" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Round Table 05</h3><p class="company">스탠다드에이 Standard.a</p></div>
+    <p class="price">가격비교 화면 최저 1,650,000원</p><p class="info">화면 배송비 30,000원.</p><a class="item-link" href="https://www.standarda-shop.co.kr/all/?idx=170" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="053"><figure><a class="product-photo" href="assets/p053.webp" target="_blank" rel="noopener noreferrer" aria-label="곡선형 거실 테이블 사진 크게 보기"><img src="assets/p053.webp" alt="곡선형 거실 테이블" width="720" height="409" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>곡선형 거실 테이블</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">둥근 모서리의 나무 상판과 어두운 중앙 받침이 보이는 낮은 테이블.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EA%B3%A1%EC%84%A0%ED%98%95+%EA%B1%B0%EC%8B%A4+%ED%85%8C%EC%9D%B4%EB%B8%94" target="_blank" rel="noopener noreferrer">비슷한 제품 검색</a></div></article>
+<article class="product-card has-photo" data-item="064"><figure><a class="product-photo" href="assets/p064.webp" target="_blank" rel="noopener noreferrer" aria-label="바르셀로나 사각 좌식 테이블 사진 크게 보기"><img src="assets/p064.webp" alt="바르셀로나 사각 좌식 테이블" width="459" height="358" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>바르셀로나 사각 좌식 테이블</h3><p class="company">백수공간 · 판매처</p></div>
+    <p class="price">할인가 280,000원</p><p class="info">90×90cm. 캡처 정상가 500,000원, 배송 50,000원.</p><a class="item-link" href="https://smartstore.naver.com/bs_space" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="066"><figure><a class="product-photo" href="assets/p066.webp" target="_blank" rel="noopener noreferrer" aria-label="에이프릴 체어 사진 크게 보기"><img src="assets/p066.webp" alt="에이프릴 체어" width="542" height="460" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>에이프릴 체어</h3><p class="company">큰바다가구점 · 판매처</p></div>
+    <p class="price">99,200원</p><p class="info">실리콘 레더와 스테인리스 프레임 표기. 캡처 정상가 160,000원, 배송은 착불 20,000원.</p><a class="item-link" href="https://www.badafurniture.co.kr/dining" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="067"><figure><a class="product-photo" href="assets/p067.webp" target="_blank" rel="noopener noreferrer" aria-label="아카시아 원목 식탁·빈티지 책상 사진 크게 보기"><img src="assets/p067.webp" alt="아카시아 원목 식탁·빈티지 책상" width="543" height="486" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>아카시아 원목 식탁·빈티지 책상</h3><p class="company">큰바다가구점 · 판매처</p></div>
+    <p class="price">재고정리 176,000원</p><p class="info">캡처 정상가 440,000원, 배송 30,000원.</p><a class="item-link" href="https://www.badafurniture.co.kr/dining" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="076"><figure><a class="product-photo" href="assets/p076.webp" target="_blank" rel="noopener noreferrer" aria-label="JC903 Table 공식 제품 사진 사진 크게 보기"><img src="assets/p076.webp" alt="JC903 Table 공식 제품 사진" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>JC903 Table 공식 제품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>JC903 Table</h3><p class="company">카레클린트 KAARE KLINT</p></div>
+    <p class="price">화면 할인가 589,000원</p><p class="info">JC Series / New One. 화면 정상가 620,000원.</p><a class="item-link" href="https://kaareklint.co.kr/product/jc903-table/4646/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="078"><figure><a class="product-photo" href="assets/p078.webp" target="_blank" rel="noopener noreferrer" aria-label="307 테이블 1900 사진 크게 보기"><img src="assets/p078.webp" alt="307 테이블 1900" width="720" height="542" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>307 테이블 1900</h3><p class="company">카레클린트 · 당근 중고</p></div>
+    <p class="price">635,000원</p><p class="info">1900 사이즈. 판매 글에 원목 갈라짐과 스크래치, 사용감이 명시돼 있어요.</p><a class="item-link" href="https://kaareklint.co.kr/product/307-table/4556/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="098"><figure><a class="product-photo" href="assets/p098.webp" target="_blank" rel="noopener noreferrer" aria-label="매립형 지문 잠금장치가 적용된 데스크 사진 크게 보기"><img src="assets/p098.webp" alt="매립형 지문 잠금장치가 적용된 데스크" width="637" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>매립형 지문 잠금장치가 적용된 데스크</h3><p class="company">Odd Train</p></div>
+    <p class="info">검정 매립형 잠금장치가 적용된 서재·오피스용 책상. 게시물은 서류와 소지품 보관을 설명해요.</p><a class="item-link" href="https://oddtrain.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="100"><figure><a class="product-photo" href="assets/p100.webp" target="_blank" rel="noopener noreferrer" aria-label="이지체어 사진 크게 보기"><img src="assets/p100.webp" alt="이지체어" width="673" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>이지체어</h3><p class="company">PLATZ 플라츠</p></div>
+    <p class="info">금속 파이프 프레임에 브라운 쿠션을 얹은 의자.</p><a class="item-link" href="https://www.theplatz.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="101"><figure><a class="product-photo" href="assets/p101.webp" target="_blank" rel="noopener noreferrer" aria-label="Tansy Table · Drawers Type 사진 크게 보기"><img src="assets/p101.webp" alt="Tansy Table · Drawers Type" width="720" height="559" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Tansy Table · Drawers Type</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
+    <p class="info">광고 화면의 서랍형 테이블. 검은 상판과 목재 수납 베이스가 보여요.</p><a class="item-link" href="https://kikodesign.co.kr/product/tansy-drawer-table/381/category/107/display/1/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="106"><figure><a class="product-photo" href="assets/p106.webp" target="_blank" rel="noopener noreferrer" aria-label="테이블·공간 맞춤 제작 사진 크게 보기"><img src="assets/p106.webp" alt="테이블·공간 맞춤 제작" width="636" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>테이블·공간 맞춤 제작</h3><p class="company">TTP Tabletop</p></div>
+    <p class="info">얇은 상판과 금속 다리 테이블이 보이며, 가구 설계·제작과 인테리어 시공을 안내해요.</p><a class="item-link" href="https://www.instagram.com/ttp_tabletop/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="122"><figure><a class="product-photo" href="assets/p122.webp" target="_blank" rel="noopener noreferrer" aria-label="오테카 원목 책상·식탁 1200 사진 크게 보기"><img src="assets/p122.webp" alt="오테카 원목 책상·식탁 1200" width="720" height="471" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>오테카 원목 책상·식탁 1200</h3><p class="company">당근 중고 · 제조사 표기 없음</p></div>
+    <p class="price">90,000원</p><p class="info">월넛브라운, 가로 1200 표기. 캡처 당시 바로구매 추가 비용 약 6,980원.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%98%A4%ED%85%8C%EC%B9%B4+%EC%9B%90%EB%AA%A9+%EC%B1%85%EC%83%81%C2%B7%EC%8B%9D%ED%83%81+1200" target="_blank" rel="noopener noreferrer">비슷한 제품 검색</a></div></article>
+<article class="product-card has-photo" data-item="124"><figure><a class="product-photo" href="assets/p124.webp" target="_blank" rel="noopener noreferrer" aria-label="UFO 사이드 테이블 사진 크게 보기"><img src="assets/p124.webp" alt="UFO 사이드 테이블" width="378" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>UFO 사이드 테이블</h3><p class="company">피콕서울 PICOK SEOUL</p></div>
+    <p class="price">313,200원</p><p class="info">캡처 정상가 348,000원, 10% 할인. 원형 상판과 원뿔 받침이 보이는 사이드 테이블.</p><a class="item-link" href="https://picokseoul.com/product/detail.html?cate_no=1&amp;display_group=4&amp;product_no=292" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="139"><figure><a class="product-photo" href="assets/p139.webp" target="_blank" rel="noopener noreferrer" aria-label="낮은 식탁 검색 참고 사진 크게 보기"><img src="assets/p139.webp" alt="낮은 식탁 검색 참고" width="720" height="515" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>낮은 식탁 검색 참고</h3><p class="company">한샘몰 · HENNING 등 검색 결과</p></div>
+    <p class="info">검정 타원형 식탁과 여러 게시물이 이어지는 화면이라 대표 검정 식탁의 제조사·제품은 확인이 필요해요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%ED%95%9C%EC%83%98%EB%AA%B0+%EB%82%AE%EC%9D%80+%EC%8B%9D%ED%83%81+%EA%B2%80%EC%83%89+%EC%B0%B8%EA%B3%A0" target="_blank" rel="noopener noreferrer">업체·제품명으로 검색</a></div></article>
+<article class="product-card has-photo" data-item="140"><figure><a class="product-photo" href="assets/p140.webp" target="_blank" rel="noopener noreferrer" aria-label="낮은 식탁·다인용 맞춤 테이블 사진 크게 보기"><img src="assets/p140.webp" alt="낮은 식탁·다인용 맞춤 테이블" width="720" height="434" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>낮은 식탁·다인용 맞춤 테이블</h3><p class="company">디엘로 DEELLO</p></div>
+    <p class="info">형태와 색을 고르는 테이블 광고. 본문 태그에는 8~10인용 식탁이 있어요.</p><a class="item-link" href="https://www.deello.co.kr/content/content.php?cont=content_15" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="146"><figure><a class="product-photo" href="assets/p146.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 프레임 다이닝 암체어 사진 크게 보기"><img src="assets/p146.webp" alt="목재 프레임 다이닝 암체어" width="696" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 프레임 다이닝 암체어</h3><p class="company">브릭나인 Brick9</p></div>
+    <p class="info">밝은 좌판이 있는 나무 암체어 광고.</p><a class="item-link" href="https://bricknine.co.kr/category/chair/103/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+
+<article class="product-card has-photo" data-item="195"><figure><a class="product-photo" href="assets/p195.webp" target="_blank" rel="noopener noreferrer" aria-label="1000 Circle Wood Edge Table 사진 크게 보기"><img src="assets/p195.webp" alt="1000 Circle Wood Edge Table" width="720" height="460" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>1000 Circle Wood Edge Table</h3><p class="company">TTP Tabletop</p></div>
+    <p class="info">1,000×1,000×740mm. 민트 상판, 오크 색 테두리, 오크 원목 다리. 디자인·색상·사이즈 변경이 가능한 주문 제작 표기.</p><a class="item-link" href="https://allroundproject.com/ttp" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="196"><figure><a class="product-photo" href="assets/p196.webp" target="_blank" rel="noopener noreferrer" aria-label="Curve Chair 사진 크게 보기"><img src="assets/p196.webp" alt="Curve Chair" width="519" height="562" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Curve Chair</h3><p class="company">Poliform 폴리폼</p></div>
+    <p class="info">Paul Conrad Architects 프로젝트에 배치된 의자 사례. 어두운 의자와 낮은 등받이, 벽 조명 구성이 보입니다.</p><a class="item-link" href="https://www.poliform.it/en/products/curve-chairs/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="storage" data-category="수납·선반" aria-labelledby="storage-title">
     <div class="section-head"><h2 id="storage-title">수납·선반</h2><p class="count">41개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>라왕합판 수납 가구</h3><p class="company">스너그로브</p></div>
-    <p class="info">오픈 선반, 이동식으로 보이는 낮은 수납 가구, 여러 높이의 장식장 사진. 미드센추리 모던 스타일.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>시스템 행거</h3><p class="company">공원컴퍼니</p></div>
-    <p class="info">드레스룸 설치 후기. 벽 한 면의 선반과 옷걸이 봉 조합이 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Work 시리즈 랙</h3><p class="company">RARERAW 레어로우</p></div>
-    <p class="info">사진에 RARERAW RACK 표기. 캡처 당시 워크 시리즈 10% 할인과 툴박스 S 증정 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가죽 모듈 사이드보드 SB014</h3><p class="company">S.P.M SYSTEM</p></div>
-    <p class="info">가죽 모듈가구의 사이드보드·장식장. 광고에 기간 한정 30% 할인 표기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>페일 베리 컬러 서랍장</h3><p class="company">시세이 See, say</p></div>
-    <p class="info">페일 베리 색상 광고. 옐로·블루·그린 서랍장도 한 화면에 나와요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>DOB 110 / Orange</h3><p class="company">DOB Modular System</p></div>
-    <p class="info">오렌지색 모듈 가구의 스타일링 영상.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>DOB 215 / Black</h3><p class="company">DOB Modular System</p></div>
-    <p class="info">블랙 전면의 낮은 수납장. 게시물.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>SH1 오픈 선반</h3><p class="company">TXTURE · 판매처 무브먼트랩</p></div>
-    <p class="price">멤버십가 686,400원</p><p class="info">캡처 정상가 880,000원. 나무 선반과 금속 기둥을 조합한 형태.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Crucial 9 Drawers</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
-    <p class="price">할인가 1,464,000원</p><p class="info">캡처 정상가 2,570,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Crucial 6 Drawers</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
-    <p class="price">할인가 1,299,000원</p><p class="info">캡처 정상가 2,280,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>낮은 목재 수납장·선반</h3><p class="company">COHEN</p></div>
-    <p class="info">경사진 천장 아래에 낮은 수납장과 선반을 배치한 광고. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>블랙 거실 수납장</h3><p class="company">ING HOME</p></div>
-    <p class="info">검정 전면에 밝은 테두리를 두른 낮은 수납장을 거실 벽에 배치한 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>BEI 시리즈</h3><p class="company">위키노 Wekino</p></div>
-    <p class="info">블루와 목재 톤 서랍장, 낮은 베이지 소파, 블루 책상이 함께 보이는 라인업 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>화이트오크 무늬목 간살 수납장</h3><p class="company">탁우드 TAKK WOOD</p></div>
-    <p class="info">주문 제작 가구. 세로 간살 도어와 오픈 선반을 조합한 형태.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가구 라인업·쇼룸</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
-    <p class="info">성수와 이태원 쇼룸을 소개한 프로필. 가구와 조명 배치 사례 참고.</p><a class="item-link" href="https://www.kikodesign.co.kr/" rel="noreferrer">관련 페이지 · kikodesign.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>페이퍼백 모듈 벽 선반</h3><p class="company">스펙트럼 표기 · 판매처 백수공간</p></div>
-    <p class="price">캡처 할인가 567,000원·373,000원</p><p class="info">책·잡지용 조립식 벽 선반. 화면에 두 구성과 무료배송, 각각 정상가 700,000원·500,000원이 적혀 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>유텐실로 벽걸이 수납 보드</h3><p class="company">백수공간 · 판매처</p></div>
-    <p class="price">할인가 83,900원</p><p class="info">캡처 정상가 150,000원, 배송 10,000원. 제조사는 확인되지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>금속 프레임 모듈 수납장</h3><p class="company">Rainwood System</p></div>
-    <p class="info">검정 서랍과 오픈 선반을 조합한 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Urban Retro 장식장·수납장</h3><p class="company">시세이 See, say</p></div>
-    <p class="info">천연 오일로 마감한 아몬드색 자작나무와 골드 톤 손잡이라는 브랜드 설명.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>칸 나눔 목재 책장</h3><p class="company">Wooddirector 우드디렉터</p></div>
-    <p class="info">화면에 ‘made by wooddirector / bookshelf’ 표기. 벽을 따라 낮게 설치한 책장 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>미드센추리 코너 수납장·언밸런스 선반·트라이앵글 선반</h3><p class="company">블리스아토 Blissatto · 편집숍</p></div>
-    <p class="info">자투리 공간에 두는 세 가지 선반을 소개한 영상. 맞춤 제작 소파 스튜디오도 운영한다고 프로필에 적혀 있어요.</p><a class="item-link" href="https://litt.ly/blissatto" rel="noreferrer">관련 페이지 · litt.ly</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>TAILOR 맞춤 수납 가구</h3><p class="company">시세이 See, say</p></div>
-    <p class="info">직선과 면을 강조한 맞춤형 가구 라인. 서랍과 수납장 등 여러 구성이 광고에 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>원목 거실장</h3><p class="company">코헨 COHEN</p></div>
-    <p class="info">나무 전면과 가는 다리가 있는 긴 거실장. 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>공유기 숨김용 목재 수납장</h3><p class="company">Wooddirector 우드디렉터</p></div>
-    <p class="info">오픈 칸과 하부 도어를 결합한 낮은 목재 수납장. 영상에서 공유기 수납을 언급해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 선반·맞춤 가구</h3><p class="company">팀브레스 Timbreath</p></div>
-    <p class="info">선반과 소형 가구가 보이며 커스터마이징은 메시지 문의로 안내돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>테일러 체스트 A · 페일 베리</h3><p class="company">시세이 See, say</p></div>
-    <p class="price">935,000원</p><p class="info">캡처 정상가 1,100,000원, 15% 할인. 판매 화면에 페일 베리 옵션이 표시돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>자작나무 서랍장 샘플</h3><p class="company">트리홈가구</p></div>
-    <p class="price">300,000원 · 착불</p><p class="info">가로 60×깊이 45×높이 94cm, 자작나무와 도장 마감. 업체 게시물의 샘플 판매 조건.</p><a class="item-link" href="https://treehome.co.kr/" rel="noreferrer">관련 페이지 · treehome.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>터치 조명이 달린 벽 선반</h3><p class="company">ARCHE 아르케</p></div>
-    <p class="info">벽에 걸린 금속 원형 선반. 광고에는 별도 시공 없이 스위치 터치로 조명을 켠다고 적혀 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가구·침대·테이블·의자·서랍장</h3><p class="company">로프트에잇 LOFT8</p></div>
-    <p class="info">프로필에서 BED, TABLE, CHAIR, DRAWER 라인과 스토어를 안내해요.</p><a class="item-link" href="https://smartstore.naver.com/lofteight" rel="noreferrer">관련 페이지 · smartstore.naver.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>공간에 맞춘 가구 주문 제작</h3><p class="company">Wooddirector 우드디렉터</p></div>
-    <p class="info">제작 사례·홈스타일링과 1:1 채팅 또는 메시지 견적 안내.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>시스템 선반</h3><p class="company">RARERAW 레어로우</p></div>
-    <p class="info">벽에 레일을 달아 선반과 하부 수납을 조합한 사례. 가구 추천 영상.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>SUS 스테인리스 선반 세트 L</h3><p class="company">무인양품 MUJI</p></div>
-    <p class="price">399,000원</p><p class="info">게시물에 나온 L 세트 가격. 스테인리스 선반 시스템.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>로아 AP750 콘솔 수납장</h3><p class="company">나무뜰</p></div>
-    <p class="info">제품 제공 표시가 있는 영상. 우드 컬러 모듈가구로 TV 옆, 침대 옆, 홈카페 배치 사례를 소개해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가구 라인업</h3><p class="company">리엔까사 Lee and Casa</p></div>
-    <p class="info">밝은 톤의 침대와 수납·거실 가구를 보여주는 프로필.</p><a class="item-link" href="https://leeandcasa.shop/" rel="noreferrer">관련 페이지 · leeandcasa.shop</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>KABINETT 시리즈</h3><p class="company">공공공일</p></div>
-    <p class="info">브랜드 화면에 820,000원과 430,000원 카드가 보이지만 세부 옵션명은 잘려 있어요. 자체 디자인과 셀렉트 가구를 소개해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>벽 한 면을 채우는 목재 책장</h3><p class="company">Wooddirector 우드디렉터</p></div>
-    <p class="info">‘made by wooddirector’ 표기. 칸막이 수납을 길게 연결한 제작 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>키친 상부장과 하부장</h3><p class="company">상부장 알론맨션 · 하부장 MMK</p></div>
-    <p class="info">게시자 댓글에서 업체를 확인할 수 있어요. 같은 댓글 스레드에 Normcorewares 제품도 나오지만, 어떤 소품을 말하는지는 사진에서 확인되지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Metal Cabinet 002</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
-    <p class="price">3,200,000원</p><p class="info">2 types 표기. 금속 캐비닛 라인업의 판매 화면 가격.</p><a class="item-link" href="https://museumofmodernkitchen.com/shop/shopbrand.html?mcode=001&amp;scode=008&amp;type=M&amp;xcode=008" rel="noreferrer">관련 페이지 · museumofmodernkitchen.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Essential Cabinet · Color/Color 800mm</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
-    <p class="price">2,210,000원</p><p class="info">캡처 정상가 2,600,000원. 1200mm와 Wood/Color 카드도 보여요. 별도 게시물에서 아일랜드 보조장, 현관 수납, 커피 스테이션, 작업용 사례를 소개해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>뮤트 주방수납장 1000 · 화이트</h3><p class="company">아이엔지홈 ING HOME</p></div>
-    <p class="price">329,000원</p><p class="info">2단, 스테인리스 상판, 1,000×550×850mm. 캡처 쿠폰 최대할인가 328,000원, 배송 30,000원. 제조사 공식 상품 페이지에는 상판 선택 옵션이 있어요.</p><a class="item-link" href="https://inggagu.cafe24.com/product/detail.html?cate_no=334&amp;display_group=1&amp;product_no=6598" rel="noreferrer">관련 페이지 · inggagu.cafe24.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>코펜하겐 사이드보드 오크 1350</h3><p class="company">코헨 COHEN</p></div>
-    <p class="price">590,000원</p><p class="info">캡처 소비자가 820,000원, 8~10주 배송 표기. 오크 옵션.</p><a class="item-link" href="https://thecohen.co.kr/product/%EC%BD%94%ED%8E%9C%ED%95%98%EA%B2%90-%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B3%B4%EB%93%9C-%EC%98%A4%ED%81%AC-1350/4936/" rel="noreferrer">관련 페이지 · thecohen.co.kr</a>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="002"><figure><a class="product-photo" href="assets/p002.webp" target="_blank" rel="noopener noreferrer" aria-label="라왕합판 수납 가구 사진 크게 보기"><img src="assets/p002.webp" alt="라왕합판 수납 가구" width="578" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>라왕합판 수납 가구</h3><p class="company">스너그로브</p></div>
+    <p class="info">오픈 선반, 이동식으로 보이는 낮은 수납 가구, 여러 높이의 장식장 사진. 미드센추리 모던 스타일.</p><a class="item-link" href="https://linktr.ee/snugrove" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="020"><figure><a class="product-photo" href="assets/p020.webp" target="_blank" rel="noopener noreferrer" aria-label="시스템 행거 사진 크게 보기"><img src="assets/p020.webp" alt="시스템 행거" width="720" height="585" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>시스템 행거</h3><p class="company">공원컴퍼니</p></div>
+    <p class="info">드레스룸 설치 후기. 벽 한 면의 선반과 옷걸이 봉 조합이 보여요.</p><a class="item-link" href="https://gongone.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="025"><figure><a class="product-photo" href="assets/p025.webp" target="_blank" rel="noopener noreferrer" aria-label="Work 시리즈 랙 사진 크게 보기"><img src="assets/p025.webp" alt="Work 시리즈 랙" width="604" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Work 시리즈 랙</h3><p class="company">RARERAW 레어로우</p></div>
+    <p class="info">사진에 RARERAW RACK 표기. 캡처 당시 워크 시리즈 10% 할인과 툴박스 S 증정 광고.</p><a class="item-link" href="https://rareraw.com/skin-skin16/category/rareraw-rack-week/507/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="026"><figure><a class="product-photo" href="assets/p026.webp" target="_blank" rel="noopener noreferrer" aria-label="가죽 모듈 사이드보드 SB014 사진 크게 보기"><img src="assets/p026.webp" alt="가죽 모듈 사이드보드 SB014" width="545" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가죽 모듈 사이드보드 SB014</h3><p class="company">S.P.M SYSTEM</p></div>
+    <p class="info">가죽 모듈가구의 사이드보드·장식장. 광고에 기간 한정 30% 할인 표기.</p><a class="item-link" href="https://m.spmsystem.shop/product/spm-%EA%B0%80%EC%A3%BD-%EB%AA%A8%EB%93%88%EA%B0%80%EA%B5%AC-%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B3%B4%EB%93%9C-%EC%9E%A5%EC%8B%9D%EC%9E%A5-sb014-event/95/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="033"><figure><a class="product-photo" href="assets/p033.webp" target="_blank" rel="noopener noreferrer" aria-label="페일 베리 컬러 서랍장 사진 크게 보기"><img src="assets/p033.webp" alt="페일 베리 컬러 서랍장" width="720" height="548" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>페일 베리 컬러 서랍장</h3><p class="company">시세이 See, say</p></div>
+    <p class="info">페일 베리 색상 광고. 옐로·블루·그린 서랍장도 한 화면에 나와요.</p><a class="item-link" href="https://seesay.co.kr/product/%ED%85%8C%EC%9D%BC%EB%9F%AC-%EB%93%9C%EB%A0%88%EC%84%9C-%ED%8E%98%EC%9D%BC-%EB%B2%A0%EB%A6%AC/8807/category/717/display/1/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="034"><figure><a class="product-photo" href="assets/p034.webp" target="_blank" rel="noopener noreferrer" aria-label="DOB 110 / Orange 사진 크게 보기"><img src="assets/p034.webp" alt="DOB 110 / Orange" width="720" height="597" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>DOB 110 / Orange</h3><p class="company">DOB Modular System</p></div>
+    <p class="info">오렌지색 모듈 가구의 스타일링 영상.</p><a class="item-link" href="https://www.instagram.com/dob_modular_system/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="035"><figure><a class="product-photo" href="assets/p035.webp" target="_blank" rel="noopener noreferrer" aria-label="DOB 215 / Black 사진 크게 보기"><img src="assets/p035.webp" alt="DOB 215 / Black" width="628" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>DOB 215 / Black</h3><p class="company">DOB Modular System</p></div>
+    <p class="info">블랙 전면의 낮은 수납장. 게시물.</p><a class="item-link" href="https://www.instagram.com/dob_modular_system/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="041"><figure><a class="product-photo" href="assets/p041.webp" target="_blank" rel="noopener noreferrer" aria-label="SH1 오픈 선반 사진 크게 보기"><img src="assets/p041.webp" alt="SH1 오픈 선반" width="531" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>SH1 오픈 선반</h3><p class="company">TXTURE · 판매처 무브먼트랩</p></div>
+    <p class="price">멤버십가 686,400원</p><p class="info">캡처 정상가 880,000원. 나무 선반과 금속 기둥을 조합한 형태.</p><a class="item-link" href="https://txture.co.kr/product/detail.html?cate_no=81&amp;display_group=1&amp;product_no=72" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="042"><figure><a class="product-photo" href="assets/p042.webp" target="_blank" rel="noopener noreferrer" aria-label="Crucial 9 Drawers 사진 크게 보기"><img src="assets/p042.webp" alt="Crucial 9 Drawers" width="472" height="511" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Crucial 9 Drawers</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
+    <p class="price">할인가 1,464,000원</p><p class="info">캡처 정상가 2,570,000원.</p><a class="item-link" href="https://www.kikodesign.co.kr/product/crucial-9-drawers/546/category/116/display/1/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="043"><figure><a class="product-photo" href="assets/p043.webp" target="_blank" rel="noopener noreferrer" aria-label="Crucial 6 Drawers 사진 크게 보기"><img src="assets/p043.webp" alt="Crucial 6 Drawers" width="472" height="511" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Crucial 6 Drawers</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
+    <p class="price">할인가 1,299,000원</p><p class="info">캡처 정상가 2,280,000원.</p><a class="item-link" href="https://kikodesign.co.kr/product/crucial-6-drawers/547/category/116/display/1/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="047"><figure><a class="product-photo" href="assets/p047.webp" target="_blank" rel="noopener noreferrer" aria-label="낮은 목재 수납장·선반 사진 크게 보기"><img src="assets/p047.webp" alt="낮은 목재 수납장·선반" width="715" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>낮은 목재 수납장·선반</h3><p class="company">COHEN</p></div>
+    <p class="info">경사진 천장 아래에 낮은 수납장과 선반을 배치한 광고. 모델명은 보이지 않아요.</p><a class="item-link" href="https://www.thecohen.co.kr/about.html" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="052"><figure><a class="product-photo" href="assets/p052.webp" target="_blank" rel="noopener noreferrer" aria-label="블랙 거실 수납장 사진 크게 보기"><img src="assets/p052.webp" alt="블랙 거실 수납장" width="720" height="555" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>블랙 거실 수납장</h3><p class="company">ING HOME</p></div>
+    <p class="info">검정 전면에 밝은 테두리를 두른 낮은 수납장을 거실 벽에 배치한 사례.</p><a class="item-link" href="https://www.ing-gagu.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="055"><figure><a class="product-photo" href="assets/p055.webp" target="_blank" rel="noopener noreferrer" aria-label="BEI 시리즈 사진 크게 보기"><img src="assets/p055.webp" alt="BEI 시리즈" width="377" height="357" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>BEI 시리즈</h3><p class="company">위키노 Wekino</p></div>
+    <p class="info">블루와 목재 톤 서랍장, 블루 책상을 함께 보여주는 라인업이에요.</p><a class="item-link" href="https://wekino.co.kr/main" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="058"><figure><a class="product-photo" href="assets/p058.webp" target="_blank" rel="noopener noreferrer" aria-label="화이트오크 무늬목 간살 수납장 사진 크게 보기"><img src="assets/p058.webp" alt="화이트오크 무늬목 간살 수납장" width="480" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>화이트오크 무늬목 간살 수납장</h3><p class="company">탁우드 TAKK WOOD</p></div>
+    <p class="info">주문 제작 가구. 세로 간살 도어와 오픈 선반을 조합한 형태.</p><a class="item-link" href="https://takkwood.com/category/%EB%A7%9E%EC%B6%A4%EA%B0%80%EA%B5%AC/46/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="061"><figure><a class="product-photo" href="assets/p061.webp" target="_blank" rel="noopener noreferrer" aria-label="가구 라인업·쇼룸 사진 크게 보기"><img src="assets/p061.webp" alt="가구 라인업·쇼룸" width="720" height="361" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가구 라인업·쇼룸</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
+    <p class="info">성수와 이태원 쇼룸을 소개한 프로필. 가구와 조명 배치 사례 참고.</p><a class="item-link" href="https://www.kikodesign.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="062"><figure><a class="product-photo" href="assets/p062.webp" target="_blank" rel="noopener noreferrer" aria-label="Paperback 선반 제조사 사진 사진 크게 보기"><img src="assets/p062.webp" alt="Paperback 선반 제조사 사진" width="600" height="600" loading="lazy" decoding="async"></a><figcaption>Paperback 선반 제조사 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>페이퍼백 모듈 벽 선반</h3><p class="company">스펙트럼 표기 · 판매처 백수공간</p></div>
+    <p class="price">캡처 할인가 567,000원·373,000원</p><p class="info">책·잡지용 조립식 벽 선반. 화면에 두 구성과 무료배송, 각각 정상가 700,000원·500,000원이 적혀 있어요.</p><a class="item-link" href="https://www.spectrumdesign.nl/en/collection/paperback-wallsystem/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="063"><figure><a class="product-photo" href="assets/p063.webp" target="_blank" rel="noopener noreferrer" aria-label="유텐실로 벽걸이 수납 보드 사진 크게 보기"><img src="assets/p063.webp" alt="유텐실로 벽걸이 수납 보드" width="519" height="588" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>유텐실로 벽걸이 수납 보드</h3><p class="company">백수공간 · 판매처</p></div>
+    <p class="price">할인가 83,900원</p><p class="info">캡처 정상가 150,000원, 배송 10,000원. 제조사는 확인되지 않아요.</p><a class="item-link" href="https://smartstore.naver.com/bs_space" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="065"><figure><a class="product-photo" href="assets/p065.webp" target="_blank" rel="noopener noreferrer" aria-label="금속 프레임 모듈 수납장 사진 크게 보기"><img src="assets/p065.webp" alt="금속 프레임 모듈 수납장" width="542" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>금속 프레임 모듈 수납장</h3><p class="company">Rainwood System</p></div>
+    <p class="info">검정 서랍과 오픈 선반을 조합한 광고.</p><a class="item-link" href="https://rainwood.co.kr/category/system/23/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="068"><figure><a class="product-photo" href="assets/p068.webp" target="_blank" rel="noopener noreferrer" aria-label="Urban Retro 장식장·수납장 사진 크게 보기"><img src="assets/p068.webp" alt="Urban Retro 장식장·수납장" width="708" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Urban Retro 장식장·수납장</h3><p class="company">시세이 See, say</p></div>
+    <p class="info">천연 오일로 마감한 아몬드색 자작나무와 골드 톤 손잡이라는 브랜드 설명.</p><a class="item-link" href="https://seesay.co.kr/product/%EC%96%B4%EB%B0%98-%EB%A0%88%ED%8A%B8%EB%A1%9C-%EC%9E%A5%EC%8B%9D%EC%9E%A5-retro/3779/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="079"><figure><a class="product-photo" href="assets/p079.webp" target="_blank" rel="noopener noreferrer" aria-label="칸 나눔 목재 책장 사진 크게 보기"><img src="assets/p079.webp" alt="칸 나눔 목재 책장" width="720" height="559" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>칸 나눔 목재 책장</h3><p class="company">Wooddirector 우드디렉터</p></div>
+    <p class="info">화면에 ‘made by wooddirector / bookshelf’ 표기. 벽을 따라 낮게 설치한 책장 사례.</p><a class="item-link" href="https://pf.kakao.com/_NNmHG" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="090"><figure><a class="product-photo" href="assets/p090.webp" target="_blank" rel="noopener noreferrer" aria-label="미드센추리 코너 수납장·언밸런스 선반·트라이앵글 선반 사진 크게 보기"><img src="assets/p090.webp" alt="미드센추리 코너 수납장·언밸런스 선반·트라이앵글 선반" width="430" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>미드센추리 코너 수납장·언밸런스 선반·트라이앵글 선반</h3><p class="company">블리스아토 Blissatto · 편집숍</p></div>
+    <p class="info">자투리 공간에 두는 세 가지 선반을 소개한 영상.</p><a class="item-link" href="https://blissatto.cafe24.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="096"><figure><a class="product-photo" href="assets/p096.webp" target="_blank" rel="noopener noreferrer" aria-label="TAILOR 맞춤 수납 가구 사진 크게 보기"><img src="assets/p096.webp" alt="TAILOR 맞춤 수납 가구" width="710" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>TAILOR 맞춤 수납 가구</h3><p class="company">시세이 See, say</p></div>
+    <p class="info">직선과 면을 강조한 맞춤형 가구 라인. 서랍과 수납장 등 여러 구성이 광고에 보여요.</p><a class="item-link" href="https://seesay.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="097"><figure><a class="product-photo" href="assets/p097.webp" target="_blank" rel="noopener noreferrer" aria-label="원목 거실장 사진 크게 보기"><img src="assets/p097.webp" alt="원목 거실장" width="720" height="591" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>원목 거실장</h3><p class="company">코헨 COHEN</p></div>
+    <p class="info">나무 전면과 가는 다리가 있는 긴 거실장. 광고.</p><a class="item-link" href="https://thecohen.co.kr/category/sideboard/261/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="099"><figure><a class="product-photo" href="assets/p099.webp" target="_blank" rel="noopener noreferrer" aria-label="공유기 숨김용 목재 수납장 사진 크게 보기"><img src="assets/p099.webp" alt="공유기 숨김용 목재 수납장" width="678" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>공유기 숨김용 목재 수납장</h3><p class="company">Wooddirector 우드디렉터</p></div>
+    <p class="info">오픈 칸과 하부 도어를 결합한 낮은 목재 수납장. 영상에서 공유기 수납을 언급해요.</p><a class="item-link" href="https://pf.kakao.com/_NNmHG" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="114"><figure><a class="product-photo" href="assets/p114.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 선반·맞춤 가구 사진 크게 보기"><img src="assets/p114.webp" alt="목재 선반·맞춤 가구" width="720" height="414" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 선반·맞춤 가구</h3><p class="company">팀브레스 Timbreath</p></div>
+    <p class="info">선반과 소형 가구가 보이며 커스터마이징은 메시지 문의로 안내돼요.</p><a class="item-link" href="https://timbreath.com/about" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="120"><figure><a class="product-photo" href="assets/p120.webp" target="_blank" rel="noopener noreferrer" aria-label="테일러 체스트 A · 페일 베리 사진 크게 보기"><img src="assets/p120.webp" alt="테일러 체스트 A · 페일 베리" width="720" height="489" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>테일러 체스트 A · 페일 베리</h3><p class="company">시세이 See, say</p></div>
+    <p class="price">935,000원</p><p class="info">캡처 정상가 1,100,000원, 15% 할인. 판매 화면에 페일 베리 옵션이 표시돼요.</p><a class="item-link" href="https://seesay.co.kr/product/%ED%85%8C%EC%9D%BC%EB%9F%AC-%EC%B2%B4%EC%8A%A4%ED%8A%B8a-%ED%8E%98%EC%9D%BC-%EB%B2%A0%EB%A6%AC/8030/category/1145/display/1/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="123"><figure><a class="product-photo" href="assets/p123.webp" target="_blank" rel="noopener noreferrer" aria-label="자작나무 서랍장 샘플 사진 크게 보기"><img src="assets/p123.webp" alt="자작나무 서랍장 샘플" width="720" height="469" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>자작나무 서랍장 샘플</h3><p class="company">트리홈가구</p></div>
+    <p class="price">300,000원 · 착불</p><p class="info">가로 60×깊이 45×높이 94cm, 자작나무와 도장 마감. 업체 게시물의 샘플 판매 조건.</p><a class="item-link" href="https://treehome.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="133"><figure><a class="product-photo" href="assets/p133.webp" target="_blank" rel="noopener noreferrer" aria-label="터치 조명이 달린 벽 선반 사진 크게 보기"><img src="assets/p133.webp" alt="터치 조명이 달린 벽 선반" width="627" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>터치 조명이 달린 벽 선반</h3><p class="company">ARCHE 아르케</p></div>
+    <p class="info">벽에 걸린 금속 원형 선반. 광고에는 별도 시공 없이 스위치 터치로 조명을 켠다고 적혀 있어요.</p><a class="item-link" href="https://www.arche-furniture.com/124" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="134"><figure><a class="product-photo" href="assets/p134.webp" target="_blank" rel="noopener noreferrer" aria-label="가구·침대·테이블·의자·서랍장 사진 크게 보기"><img src="assets/p134.webp" alt="가구·침대·테이블·의자·서랍장" width="720" height="282" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가구·침대·테이블·의자·서랍장</h3><p class="company">로프트에잇 LOFT8</p></div>
+    <p class="info">프로필에서 BED, TABLE, CHAIR, DRAWER 라인과 스토어를 안내해요.</p><a class="item-link" href="https://smartstore.naver.com/lofteight" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="141"><figure><a class="product-photo" href="assets/p141.webp" target="_blank" rel="noopener noreferrer" aria-label="공간에 맞춘 가구 주문 제작 사진 크게 보기"><img src="assets/p141.webp" alt="공간에 맞춘 가구 주문 제작" width="720" height="390" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>공간에 맞춘 가구 주문 제작</h3><p class="company">Wooddirector 우드디렉터</p></div>
+    <p class="info">제작 사례·홈스타일링과 1:1 채팅 또는 메시지 견적 안내.</p><a class="item-link" href="https://pf.kakao.com/_NNmHG" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="148"><figure><a class="product-photo" href="assets/p148.webp" target="_blank" rel="noopener noreferrer" aria-label="시스템 선반 사진 크게 보기"><img src="assets/p148.webp" alt="시스템 선반" width="542" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>시스템 선반</h3><p class="company">RARERAW 레어로우</p></div>
+    <p class="info">벽에 레일을 달아 선반과 하부 수납을 조합한 사례. 가구 추천 영상.</p><a class="item-link" href="https://rareraw.com/category/shop/286" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="149"><figure><a class="product-photo" href="assets/p149.webp" target="_blank" rel="noopener noreferrer" aria-label="SUS 스테인리스 선반 세트 L 사진 크게 보기"><img src="assets/p149.webp" alt="SUS 스테인리스 선반 세트 L" width="383" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>SUS 스테인리스 선반 세트 L</h3><p class="company">무인양품 MUJI</p></div>
+    <p class="price">399,000원</p><p class="info">게시물에 나온 L 세트 가격. 스테인리스 선반 시스템.</p><a class="item-link" href="https://mujikorea.co.kr/products/view/1005256" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="156"><figure><a class="product-photo" href="assets/p156.webp" target="_blank" rel="noopener noreferrer" aria-label="로아 AP750 콘솔 수납장 사진 크게 보기"><img src="assets/p156.webp" alt="로아 AP750 콘솔 수납장" width="720" height="448" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>로아 AP750 콘솔 수납장</h3><p class="company">나무뜰</p></div>
+    <p class="info">제품 제공 표시가 있는 영상. 우드 컬러 모듈가구로 TV 옆, 침대 옆, 홈카페 배치 사례를 소개해요.</p><a class="item-link" href="https://store.ohou.se/goods/3139201" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="160"><figure><a class="product-photo" href="assets/p160.webp" target="_blank" rel="noopener noreferrer" aria-label="가구 라인업 사진 크게 보기"><img src="assets/p160.webp" alt="가구 라인업" width="720" height="580" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가구 라인업</h3><p class="company">리엔까사 Lee and Casa</p></div>
+    <p class="info">밝은 톤의 침대와 수납·거실 가구를 보여주는 프로필.</p><a class="item-link" href="https://smartstore.naver.com/leeandcasa" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="186"><figure><a class="product-photo" href="assets/p186.webp" target="_blank" rel="noopener noreferrer" aria-label="KABINETT 시리즈 사진 크게 보기"><img src="assets/p186.webp" alt="KABINETT 시리즈" width="720" height="295" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>KABINETT 시리즈</h3><p class="company">공공공일</p></div>
+    <p class="info">브랜드 화면에 820,000원과 430,000원 카드가 보이지만 세부 옵션명은 잘려 있어요. 자체 디자인과 셀렉트 가구를 소개해요.</p><a class="item-link" href="https://0001.furniture/product/list.html?cate_no=70" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="192"><figure><a class="product-photo" href="assets/p192.webp" target="_blank" rel="noopener noreferrer" aria-label="벽 한 면을 채우는 목재 책장 사진 크게 보기"><img src="assets/p192.webp" alt="벽 한 면을 채우는 목재 책장" width="529" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>벽 한 면을 채우는 목재 책장</h3><p class="company">Wooddirector 우드디렉터</p></div>
+    <p class="info">‘made by wooddirector’ 표기. 칸막이 수납을 길게 연결한 제작 사례.</p><a class="item-link" href="https://link.inpock.co.kr/wooddirector" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="193"><figure><a class="product-photo" href="assets/p193.webp" target="_blank" rel="noopener noreferrer" aria-label="키친 상부장과 하부장 사진 크게 보기"><img src="assets/p193.webp" alt="키친 상부장과 하부장" width="458" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>키친 상부장과 하부장</h3><p class="company">상부장 알론맨션 · 하부장 MMK</p></div>
+    <p class="info">게시자 댓글에서 업체를 확인할 수 있어요. 같은 댓글 스레드에 Normcorewares 제품도 나오지만, 어떤 소품을 말하는지는 사진에서 확인되지 않아요.</p><a class="item-link" href="https://alon-mansion.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="198"><figure><a class="product-photo" href="assets/p198.webp" target="_blank" rel="noopener noreferrer" aria-label="Metal Cabinet 002 사진 크게 보기"><img src="assets/p198.webp" alt="Metal Cabinet 002" width="460" height="460" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Metal Cabinet 002</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
+    <p class="price">3,200,000원</p><p class="info">2 types 표기. 금속 캐비닛 라인업의 판매 화면 가격.</p><a class="item-link" href="https://www.museumofmodernkitchen.com/shop/shopdetail.html?branduid=12311874" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="199"><figure><a class="product-photo" href="assets/p199.webp" target="_blank" rel="noopener noreferrer" aria-label="Essential Cabinet · Color/Color 800mm 사진 크게 보기"><img src="assets/p199.webp" alt="Essential Cabinet · Color/Color 800mm" width="459" height="460" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Essential Cabinet · Color/Color 800mm</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
+    <p class="price">2,210,000원</p><p class="info">캡처 정상가 2,600,000원. 1200mm와 Wood/Color 카드도 보여요. 별도 게시물에서 아일랜드 보조장, 현관 수납, 커피 스테이션, 작업용 사례를 소개해요.</p><a class="item-link" href="https://www.museumofmodernkitchen.com/shop/shopdetail.html?branduid=12315713" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="200"><figure><a class="product-photo" href="assets/p200.webp" target="_blank" rel="noopener noreferrer" aria-label="뮤트 주방수납장 1000 · 화이트 사진 크게 보기"><img src="assets/p200.webp" alt="뮤트 주방수납장 1000 · 화이트" width="674" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>뮤트 주방수납장 1000 · 화이트</h3><p class="company">아이엔지홈 ING HOME</p></div>
+    <p class="price">329,000원</p><p class="info">2단, 스테인리스 상판, 1,000×550×850mm. 캡처 쿠폰 최대할인가 328,000원, 배송 30,000원. 제조사 공식 상품 페이지에는 상판 선택 옵션이 있어요.</p><a class="item-link" href="https://inggagu.cafe24.com/product/detail.html?cate_no=334&amp;display_group=1&amp;product_no=6598" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="223"><figure><a class="product-photo" href="assets/p223.webp" target="_blank" rel="noopener noreferrer" aria-label="코펜하겐 사이드보드 오크 1350 사진 크게 보기"><img src="assets/p223.webp" alt="코펜하겐 사이드보드 오크 1350" width="720" height="468" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>코펜하겐 사이드보드 오크 1350</h3><p class="company">코헨 COHEN</p></div>
+    <p class="price">590,000원</p><p class="info">캡처 소비자가 820,000원, 8~10주 배송 표기. 오크 옵션.</p><a class="item-link" href="https://thecohen.co.kr/product/%EC%BD%94%ED%8E%9C%ED%95%98%EA%B2%90-%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B3%B4%EB%93%9C-%EC%98%A4%ED%81%AC-1350/4936/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="lighting" data-category="조명" aria-labelledby="lighting-title">
     <div class="section-head"><h2 id="lighting-title">조명</h2><p class="count">11개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>Kate Spade New York 조명</h3><p class="company">Kate Spade New York · 검색 결과 Capitol Lighting</p></div>
-    <p class="info">천장 조명, 욕실용 LED 조명, 테이블 램프 검색 참고. 선택된 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>토니 펜던트</h3><p class="company">보나키아 Bonakia</p></div>
-    <p class="info">인테리어 자재 목록에 식탁등으로 나와요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>위치 조절형 식탁등</h3><p class="company">사진에서 확인 안 됨 · 공동구매 예고 게시물</p></div>
-    <p class="info">360° 각도와 최대 90cm 길이 조절, 크롬 바디라는 게시물 설명. 제조사·모델은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Baviang Wall 글라스·황동 벽등</h3><p class="company">마크 조명 Mark Lighting</p></div>
-    <p class="info">Wall Lamp #24. 녹색 유리와 황동 접합부가 보이는 벽등.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>명주·소복·광화·도산 등 조명</h3><p class="company">리을 라이팅 RIEUL LIGHTING</p></div>
-    <p class="info">한국 미감을 바탕으로 한 조명 라인업이 프로필에 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>호른 매립형 조명</h3><p class="company">인앤아웃라이트 INNOUT LIGHT</p></div>
-    <p class="info">릴스에 슬림한 커버, 얇은 바디, 고출력이라는 설명.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Kia Table Lamp</h3><p class="company">보나키아 Bonakia</p></div>
-    <p class="price">272,000원</p><p class="info">크롬 톤 하단과 원뿔형 갓이 보이는 테이블 램프.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>프리즘 LED 멀티조명 PL-41WH</h3><p class="company">크레모아 · 댓글의 제품 표기</p></div>
-    <p class="info">동영상 게시자의 댓글에서 충전식 PL-41WH로 답변한 제품.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>펜던트·스탠드 조명</h3><p class="company">LIMAS 라이마스</p></div>
-    <p class="info">프로필과 여러 스타일의 설치 사진.</p><a class="item-link" href="https://limas.co.kr/" rel="noreferrer">관련 페이지 · limas.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>매입등·간접조명·라인 조명</h3><p class="company">인앤아웃라이트 INNOUT LIGHT</p></div>
-    <p class="info">기본 조명 구매처 추천 영상. 2~4인치 다운라이트, 멀티 매입등, 라인바, 간접조명이 화면에 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>포인트 조명 쇼핑몰</h3><p class="company">마크 라이팅 Mark Lighting</p></div>
-    <p class="info">추천 영상에 컬러가 다른 테이블 조명이 두 개 보여요. 모델은 캡처에서 확인이 어려워요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="024"><figure><a class="product-photo" href="assets/p024.webp" target="_blank" rel="noopener noreferrer" aria-label="Kate Spade New York 조명 사진 크게 보기"><img src="assets/p024.webp" alt="Kate Spade New York 조명" width="720" height="225" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Kate Spade New York 조명</h3><p class="company">Kate Spade New York · 검색 결과 Capitol Lighting</p></div>
+    <p class="info">천장 조명, 욕실용 LED 조명, 테이블 램프 검색 참고. 선택된 모델명은 보이지 않아요.</p><a class="item-link" href="https://www.visualcomfort.com/us/c/our-designers/kate-spade-new-york" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="088"><figure><a class="product-photo" href="assets/p088.webp" target="_blank" rel="noopener noreferrer" aria-label="토니 펜던트 제품 사진 사진 크게 보기"><img src="assets/p088.webp" alt="토니 펜던트 제품 사진" width="480" height="600" loading="lazy" decoding="async"></a><figcaption>토니 펜던트 제품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>토니 펜던트</h3><p class="company">보나키아 Bonakia</p></div>
+    <p class="info">인테리어 자재 목록에 식탁등으로 나와요.</p><a class="item-link" href="https://bonakia.com/product/tony-pendant/35/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="094"><figure><a class="product-photo" href="assets/p094.webp" target="_blank" rel="noopener noreferrer" aria-label="위치 조절형 식탁등 사진 크게 보기"><img src="assets/p094.webp" alt="위치 조절형 식탁등" width="467" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>위치 조절형 식탁등</h3><p class="company">사진에서 확인 안 됨 · 공동구매 예고 게시물</p></div>
+    <p class="info">360° 각도와 최대 90cm 길이 조절, 크롬 바디라는 게시물 설명. 제조사·모델은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%82%AC%EC%A7%84%EC%97%90%EC%84%9C+%ED%99%95%EC%9D%B8+%EC%95%88+%EB%90%A8+%EC%9C%84%EC%B9%98+%EC%A1%B0%EC%A0%88%ED%98%95+%EC%8B%9D%ED%83%81%EB%93%B1" target="_blank" rel="noopener noreferrer">업체·제품명으로 검색</a></div></article>
+<article class="product-card has-photo" data-item="102"><figure><a class="product-photo" href="assets/p102.webp" target="_blank" rel="noopener noreferrer" aria-label="Baviang Wall 글라스·황동 벽등 사진 크게 보기"><img src="assets/p102.webp" alt="Baviang Wall 글라스·황동 벽등" width="510" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Baviang Wall 글라스·황동 벽등</h3><p class="company">마크 조명 Mark Lighting</p></div>
+    <p class="info">Wall Lamp #24. 녹색 유리와 황동 접합부가 보이는 벽등.</p><a class="item-link" href="https://marklighting.co.kr/shop_view/?idx=224" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="105"><figure><a class="product-photo" href="assets/p105.webp" target="_blank" rel="noopener noreferrer" aria-label="명주·소복·광화·도산 등 조명 사진 크게 보기"><img src="assets/p105.webp" alt="명주·소복·광화·도산 등 조명" width="720" height="341" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>명주·소복·광화·도산 등 조명</h3><p class="company">리을 라이팅 RIEUL LIGHTING</p></div>
+    <p class="info">한국 미감을 바탕으로 한 조명 라인업이 프로필에 보여요.</p><a class="item-link" href="https://rieullighting.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="109"><figure><a class="product-photo" href="assets/p109.webp" target="_blank" rel="noopener noreferrer" aria-label="호른 매립형 조명 사진 크게 보기"><img src="assets/p109.webp" alt="호른 매립형 조명" width="547" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>호른 매립형 조명</h3><p class="company">인앤아웃라이트 INNOUT LIGHT</p></div>
+    <p class="info">릴스에 슬림한 커버, 얇은 바디, 고출력이라는 설명.</p><a class="item-link" href="https://innoutlight.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="110"><figure><a class="product-photo" href="assets/p110.webp" target="_blank" rel="noopener noreferrer" aria-label="Kia Table Lamp 사진 크게 보기"><img src="assets/p110.webp" alt="Kia Table Lamp" width="521" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Kia Table Lamp</h3><p class="company">보나키아 Bonakia</p></div>
+    <p class="price">272,000원</p><p class="info">크롬 톤 하단과 원뿔형 갓이 보이는 테이블 램프.</p><a class="item-link" href="https://bonakia.com/product/kia-table-lamp/33/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="129"><figure><a class="product-photo" href="assets/p129.webp" target="_blank" rel="noopener noreferrer" aria-label="PL-41WH 제품 사진 사진 크게 보기"><img src="assets/p129.webp" alt="PL-41WH 제품 사진" width="400" height="400" loading="lazy" decoding="async"></a><figcaption>PL-41WH 제품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>프리즘 LED 멀티조명 PL-41WH</h3><p class="company">크레모아 · 댓글의 제품 표기</p></div>
+    <p class="info">동영상 게시자의 댓글에서 충전식 PL-41WH로 답변한 제품.</p><a class="item-link" href="https://www.10x10.co.kr/shopping/category_prd.asp?itemid=4454403" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="132"><figure><a class="product-photo" href="assets/p132.webp" target="_blank" rel="noopener noreferrer" aria-label="펜던트·스탠드 조명 사진 크게 보기"><img src="assets/p132.webp" alt="펜던트·스탠드 조명" width="720" height="411" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>펜던트·스탠드 조명</h3><p class="company">LIMAS 라이마스</p></div>
+    <p class="info">프로필과 여러 스타일의 설치 사진.</p><a class="item-link" href="https://limas.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="211"><figure><a class="product-photo" href="assets/p211.webp" target="_blank" rel="noopener noreferrer" aria-label="매입등·간접조명·라인 조명 사진 크게 보기"><img src="assets/p211.webp" alt="매입등·간접조명·라인 조명" width="720" height="223" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>매입등·간접조명·라인 조명</h3><p class="company">인앤아웃라이트 INNOUT LIGHT</p></div>
+    <p class="info">기본 조명 구매처 추천 영상. 2~4인치 다운라이트, 멀티 매입등, 라인바, 간접조명이 화면에 보여요.</p><a class="item-link" href="https://innoutlight.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="212"><figure><a class="product-photo" href="assets/p212.webp" target="_blank" rel="noopener noreferrer" aria-label="포인트 조명 쇼핑몰 사진 크게 보기"><img src="assets/p212.webp" alt="포인트 조명 쇼핑몰" width="720" height="367" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>포인트 조명 쇼핑몰</h3><p class="company">마크 라이팅 Mark Lighting</p></div>
+    <p class="info">추천 영상에 컬러가 다른 테이블 조명이 두 개 보여요. 모델은 캡처에서 확인이 어려워요.</p><a class="item-link" href="https://marklighting.co.kr/Stand" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="electrical" data-category="전기·스마트홈" aria-labelledby="electrical-title">
     <div class="section-head"><h2 id="electrical-title">전기·스마트홈</h2><p class="count">14개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>Nest Learning Thermostat 4세대</h3><p class="company">Google</p></div>
-    <p class="info">제품명은 JM Design 게시자의 답글에서 확인했어요. 설치 환경과 대수에 따라 비용이 다르고 추가 부품이나 어댑터가 필요할 수 있다는 답변이 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>조합형 벽 스위치·콘센트</h3><p class="company">클릭 CLICK</p></div>
-    <p class="info">벽 스위치와 콘센트 모듈을 여러 조합으로 구성하는 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>아이프레임 이동식 TV 스탠드</h3><p class="company">빌티니 Builtini</p></div>
-    <p class="info">광고에서 이동과 회전 기능을 소개해요. 뒤쪽 세부 모델명은 잘려 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>전동 블라인드</h3><p class="company">헤이홈 Hejhome</p></div>
-    <p class="info">전동 조작 장면이 담긴 광고. 구동기 모델과 설치 규격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>아펠라 스위치</h3><p class="company">르그랑 Legrand</p></div>
-    <p class="info">구축 아파트 시공 목록과 미쁘다의 스위치 비교 영상에 공통으로 나와요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>실링팬</h3><p class="company">에어룩스</p></div>
-    <p class="info">구축 아파트 시공 사례에서 나온 업체명. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>시공 업체의 스위치 8종 비교</h3><p class="company">미쁘다</p></div>
-    <p class="info">테크노라인, 카티파티, 아호서울, 르그랑 엑셀, 고네오, 오브 커버, 르그랑 아펠라, P.F.S. 알루미늄. 같은 화면의 Google Nest 4세대는 난방 온도조절기예요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>기존 스위치에 끼우는 커버</h3><p class="company">Magsi</p></div>
-    <p class="info">기존 스위치 위에 덧씌우는 타입으로 소개돼요. 모브·올리브 색상 예시.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>노브형 디머 스위치</h3><p class="company">Dewmit</p></div>
-    <p class="info">세라믹 코팅 황동 플레이트와 노브를 고르는 타입. 포틀랜드 브랜드라는 소개.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>그레인 스위치</h3><p class="company">디자인시스템</p></div>
-    <p class="info">벽지의 질감·색감에 맞춘 국내 맞춤형 스위치로 소개돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Lucky Switch Cover</h3><p class="company">포식스먼스 46month</p></div>
-    <p class="price">26,000원</p><p class="info">더에디트 캡처의 가격. 기존 스위치를 덮는 네잎클로버 모양 커버. 추천 글에는 다른 레트로 토글 형태도 나와요.</p><a class="item-link" href="https://46month.kr/product/list.html?cate_no=43" rel="noreferrer">관련 페이지 · 46month.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>콘센트 가격 비교</h3><p class="company">융 JUNG · 쿠스코</p></div>
-    <p class="price">캡처 비교 예시 33,000원·3,000원</p><p class="info">시공 게시자가 각 콘센트의 개당 비용 예시를 제시했어요. 품번은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>터치감 비교 벽 스위치</h3><p class="company">비스로바 VISROVA</p></div>
-    <p class="info">3구 벽 스위치를 누르는 광고. 한국 프리미엄 스위치 파츠 표기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>스위치·콘센트와 연결되는 새 벽면 제품</h3><p class="company">PARTS 파츠</p></div>
-    <p class="info">원형 디스플레이와 흰색 스위치가 한 플레이트에 나오는 출시 예고 이미지. 정확한 모델명과 출시 상태는 확인되지 않아요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="007"><figure><a class="product-photo" href="assets/p007.webp" target="_blank" rel="noopener noreferrer" aria-label="Nest Learning Thermostat 4세대 사진 크게 보기"><img src="assets/p007.webp" alt="Nest Learning Thermostat 4세대" width="720" height="526" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Nest Learning Thermostat 4세대</h3><p class="company">Google</p></div>
+    <p class="info">제품명은 JM Design 게시자의 답글에서 확인했어요. 설치 환경과 대수에 따라 비용이 다르고 추가 부품이나 어댑터가 필요할 수 있다는 답변이 있어요.</p><a class="item-link" href="https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="019"><figure><a class="product-photo" href="assets/p019.webp" target="_blank" rel="noopener noreferrer" aria-label="조합형 벽 스위치·콘센트 사진 크게 보기"><img src="assets/p019.webp" alt="조합형 벽 스위치·콘센트" width="720" height="211" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>조합형 벽 스위치·콘센트</h3><p class="company">클릭 CLICK</p></div>
+    <p class="info">벽 스위치와 콘센트 모듈을 여러 조합으로 구성하는 사례.</p><a class="item-link" href="https://kr.click-elec.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="037"><figure><a class="product-photo" href="assets/p037.webp" target="_blank" rel="noopener noreferrer" aria-label="아이프레임 이동식 TV 스탠드 사진 크게 보기"><img src="assets/p037.webp" alt="아이프레임 이동식 TV 스탠드" width="644" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>아이프레임 이동식 TV 스탠드</h3><p class="company">빌티니 Builtini</p></div>
+    <p class="info">광고에서 이동과 회전 기능을 소개해요. 뒤쪽 세부 모델명은 잘려 있어요.</p><a class="item-link" href="https://builtini.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="080"><figure><a class="product-photo" href="assets/p080.webp" target="_blank" rel="noopener noreferrer" aria-label="전동 블라인드 사진 크게 보기"><img src="assets/p080.webp" alt="전동 블라인드" width="634" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>전동 블라인드</h3><p class="company">헤이홈 Hejhome</p></div>
+    <p class="info">전동 조작 장면이 담긴 광고. 구동기 모델과 설치 규격은 보이지 않아요.</p><a class="item-link" href="https://hej.life/product/list.html?cate_no=86" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="085"><div class="product-copy"><div class="item-heading"><h3>아펠라 스위치</h3><p class="company">르그랑 Legrand</p></div>
+    <p class="info">구축 아파트 시공 목록과 미쁘다의 스위치 비교 영상에 공통으로 나와요.</p><a class="item-link" href="https://www.legrand.co.kr/ko/%EC%A0%9C%ED%92%88/%EC%95%84%ED%8E%A0%EB%9D%BC/%EC%8A%A4%EC%9C%84%EC%B9%98%EC%95%84%ED%8E%A0%EB%9D%BC" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card" data-item="089"><div class="product-copy"><div class="item-heading"><h3>실링팬</h3><p class="company">에어룩스</p></div>
+    <p class="info">구축 아파트 시공 사례에서 나온 업체명. 모델명은 보이지 않아요.</p><a class="item-link" href="https://luxlamkorea.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="104"><figure><a class="product-photo" href="assets/p104.webp" target="_blank" rel="noopener noreferrer" aria-label="시공 업체의 스위치 8종 비교 사진 크게 보기"><img src="assets/p104.webp" alt="시공 업체의 스위치 8종 비교" width="720" height="340" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>시공 업체의 스위치 8종 비교</h3><p class="company">미쁘다</p></div>
+    <p class="info">테크노라인, 카티파티, 아호서울, 르그랑 엑셀, 고네오, 오브 커버, 르그랑 아펠라, P.F.S. 알루미늄. 같은 화면의 Google Nest 4세대는 난방 온도조절기예요.</p><a class="item-link" href="https://www.instagram.com/hanssem_mbbd/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="115"><figure><a class="product-photo" href="assets/p115.webp" target="_blank" rel="noopener noreferrer" aria-label="기존 스위치에 끼우는 커버 사진 크게 보기"><img src="assets/p115.webp" alt="기존 스위치에 끼우는 커버" width="587" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>기존 스위치에 끼우는 커버</h3><p class="company">Magsi</p></div>
+    <p class="info">기존 스위치 위에 덧씌우는 타입으로 소개돼요. 모브·올리브 색상 예시.</p><a class="item-link" href="https://magsidesign.com/collections/switch" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="116"><figure><a class="product-photo" href="assets/p116.webp" target="_blank" rel="noopener noreferrer" aria-label="노브형 디머 스위치 사진 크게 보기"><img src="assets/p116.webp" alt="노브형 디머 스위치" width="720" height="583" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>노브형 디머 스위치</h3><p class="company">DIMWIT</p></div>
+    <p class="info">세라믹 코팅 황동 플레이트와 노브를 고르는 타입. 포틀랜드 브랜드라는 소개.</p><a class="item-link" href="https://dimwit.world/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="117"><figure><a class="product-photo" href="assets/p117.webp" target="_blank" rel="noopener noreferrer" aria-label="그레인 스위치 사진 크게 보기"><img src="assets/p117.webp" alt="그레인 스위치" width="720" height="508" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>그레인 스위치</h3><p class="company">디자인시스템</p></div>
+    <p class="info">벽지의 질감·색감에 맞춘 국내 맞춤형 스위치로 소개돼요.</p><a class="item-link" href="https://dsled.kr/shop0201/?idx=209" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="118"><figure><a class="product-photo" href="assets/p118.webp" target="_blank" rel="noopener noreferrer" aria-label="Lucky Switch Cover 사진 크게 보기"><img src="assets/p118.webp" alt="Lucky Switch Cover" width="584" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Lucky Switch Cover</h3><p class="company">포식스먼스 46month</p></div>
+    <p class="price">26,000원</p><p class="info">더에디트 캡처의 가격. 기존 스위치를 덮는 네잎클로버 모양 커버. 추천 글에는 다른 레트로 토글 형태도 나와요.</p><a class="item-link" href="https://46month.kr/product/list.html?cate_no=43" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="137"><div class="product-copy"><div class="item-heading"><h3>콘센트 가격 비교</h3><p class="company">융 JUNG · 쿠스코</p></div>
+    <p class="price">캡처 비교 예시 33,000원·3,000원</p><p class="info">시공 게시자가 각 콘센트의 개당 비용 예시를 제시했어요. 품번은 보이지 않아요.</p><a class="item-link" href="https://www.jung-group.com/ko-KR/SCHUKO/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="204"><figure><a class="product-photo" href="assets/p204.webp" target="_blank" rel="noopener noreferrer" aria-label="터치감 비교 벽 스위치 사진 크게 보기"><img src="assets/p204.webp" alt="터치감 비교 벽 스위치" width="720" height="454" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>터치감 비교 벽 스위치</h3><p class="company">비스로바 VISROVA</p></div>
+    <p class="info">3구 벽 스위치를 누르는 광고. 한국 프리미엄 스위치 파츠 표기.</p><a class="item-link" href="https://www.visrova.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="209"><figure><a class="product-photo" href="assets/p209.webp" target="_blank" rel="noopener noreferrer" aria-label="스위치·콘센트와 연결되는 새 벽면 제품 사진 크게 보기"><img src="assets/p209.webp" alt="스위치·콘센트와 연결되는 새 벽면 제품" width="720" height="497" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>스위치·콘센트와 연결되는 새 벽면 제품</h3><p class="company">PARTS 파츠</p></div>
+    <p class="info">원형 디스플레이와 흰색 스위치가 한 플레이트에 나오는 출시 예고 이미지. 정확한 모델명과 출시 상태는 확인되지 않아요.</p><a class="item-link" href="https://www.instagram.com/parts.kr/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="bath" data-category="욕실·수전" aria-labelledby="bath-title">
     <div class="section-head"><h2 id="bath-title">욕실·수전</h2><p class="count">13개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>수전·욕실 액세서리</h3><p class="company">VOLA 볼라</p></div>
-    <p class="info">광고는 1968년 아르네 야콥센 디자인과 27가지 색상·마감을 소개해요. 개별 모델명과 가격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>욕실 제품·공간 사례</h3><p class="company">KOHLER 콜러</p></div>
-    <p class="info">프로필의 수전·세면대·욕조 설치 이미지. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>CLEANZONE 폴라블루 룩북</h3><p class="company">PILOTO 필로토</p></div>
-    <p class="info">비토 팝업 뚜껑 폴라블루, 뚜뚜 단싱크 겸용 201 블루 수전, 르메이탑 338C 폴라블루 세면기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>깜포르테 860 싱크볼 · 니켈 80127 수전</h3><p class="company">백조 · 슈티에</p></div>
-    <p class="info">싱크볼은 엠보 코팅 표기. 수전과 싱크볼은 별개 제품이에요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>휴젠뜨 2 욕실 환풍기</h3><p class="company">힘펠 휴젠뜨</p></div>
-    <p class="info">시공 사례 목록의 업체·제품군 표기. 세부 모델은 없어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>파스텔 톤 욕실 제품</h3><p class="company">The Water Monopoly</p></div>
-    <p class="info">욕실 브랜드 추천 영상. 파스텔 색상의 욕실 기물을 소개해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>비비드 컬러 수전</h3><p class="company">Fantini 판티니</p></div>
-    <p class="info">욕실 브랜드 추천 영상. 색이 선명한 수전 참고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>이탈리아 욕실 제품</h3><p class="company">Antonio Lupi 안토니오 루피</p></div>
-    <p class="info">욕실 브랜드 추천 영상. 표기가 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>욕실 자재·액세서리</h3><p class="company">시오튜 Siotu</p></div>
-    <p class="info">다채로운 색의 수전, 거울, 수납장·타일이 나오는 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>주방 싱크 수전 비교</h3><p class="company">한스그로헤 · 라우체</p></div>
-    <p class="price">캡처 비교 예시 1,200,000원·440,000원</p><p class="info">게시물에서 한스그로헤 수전과 라우체 피오를 비교해요. 한스그로헤 품번은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>기둥형 세면대와 슬림 펜던트</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">돌 질감의 독립형 세면대와 천장에서 내려오는 슬림 조명이 보이는 욕실 참고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>욕실 거울·수납장 모듈</h3><p class="company">그레이바스 GRAYBATH</p></div>
-    <p class="info">화이트·우드·블루 톤 벽면 수납과 거울 조합 광고. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>욕실용품·수전 판매처</h3><p class="company">온바스 ONBATH · 하라디자인 HARA</p></div>
-    <p class="info">온바스에서 필로토·아메리칸스탠다드·이든바스 등 브랜드와 세면기·욕조를 소개해요. 하라 화면에는 EK-6001NBM 무광 니켈 6-way 주방 수전이 보여요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="017"><figure><a class="product-photo" href="assets/p017.webp" target="_blank" rel="noopener noreferrer" aria-label="수전·욕실 액세서리 사진 크게 보기"><img src="assets/p017.webp" alt="수전·욕실 액세서리" width="322" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>수전·욕실 액세서리</h3><p class="company">VOLA 볼라</p></div>
+    <p class="info">광고는 1968년 아르네 야콥센 디자인과 27가지 색상·마감을 소개해요. 개별 모델명과 가격은 보이지 않아요.</p><a class="item-link" href="https://en.vola.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="022"><figure><a class="product-photo" href="assets/p022.webp" target="_blank" rel="noopener noreferrer" aria-label="욕실 제품·공간 사례 사진 크게 보기"><img src="assets/p022.webp" alt="욕실 제품·공간 사례" width="679" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>욕실 제품·공간 사례</h3><p class="company">KOHLER 콜러</p></div>
+    <p class="info">프로필의 수전·세면대·욕조 설치 이미지. 모델명은 보이지 않아요.</p><a class="item-link" href="https://www.kohler.co.kr/browse/bathroom" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="038"><figure><a class="product-photo" href="assets/p038.webp" target="_blank" rel="noopener noreferrer" aria-label="CLEANZONE 폴라블루 룩북 사진 크게 보기"><img src="assets/p038.webp" alt="CLEANZONE 폴라블루 룩북" width="495" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>CLEANZONE 폴라블루 룩북</h3><p class="company">PILOTO 필로토</p></div>
+    <p class="info">비토 팝업 뚜껑 폴라블루, 뚜뚜 단싱크 겸용 201 블루 수전, 르메이탑 338C 폴라블루 세면기.</p><a class="item-link" href="https://piloto.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="086"><figure><a class="product-photo" href="assets/p086.webp" target="_blank" rel="noopener noreferrer" aria-label="백조 깜뽀르테 860 싱크볼 사진 크게 보기"><img src="assets/p086.webp" alt="백조 깜뽀르테 860 싱크볼" width="720" height="511" loading="lazy" decoding="async"></a><figcaption>백조 깜뽀르테 860 싱크볼</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>깜포르테 860 싱크볼 · 니켈 80127 수전</h3><p class="company">백조 · 슈티에</p></div>
+    <p class="info">싱크볼은 엠보 코팅 표기. 수전과 싱크볼은 별개 제품이에요.</p><a class="item-link" href="https://baekjosink.com/product_list/calmforte-860/" target="_blank" rel="noopener noreferrer">백조 싱크볼 공식 페이지</a></div></article>
+<article class="product-card has-photo" data-item="087"><figure><a class="product-photo" href="assets/p087.webp" target="_blank" rel="noopener noreferrer" aria-label="휴젠뜨 2 제품 사진 사진 크게 보기"><img src="assets/p087.webp" alt="휴젠뜨 2 제품 사진" width="600" height="600" loading="lazy" decoding="async"></a><figcaption>휴젠뜨 2 제품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>휴젠뜨 2 욕실 환풍기</h3><p class="company">힘펠 휴젠뜨</p></div>
+    <p class="info">시공 사례 목록의 업체·제품군 표기. 세부 모델은 없어요.</p><a class="item-link" href="https://www.costco.co.kr/Appliances/Seasonal-Appliances/FansAir-Circulator/HIMPEL-HUEZENTTE-2/p/694158" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="091"><figure><a class="product-photo" href="assets/p091.webp" target="_blank" rel="noopener noreferrer" aria-label="파스텔 톤 욕실 제품 사진 크게 보기"><img src="assets/p091.webp" alt="파스텔 톤 욕실 제품" width="720" height="534" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>파스텔 톤 욕실 제품</h3><p class="company">The Water Monopoly</p></div>
+    <p class="info">욕실 브랜드 추천 영상. 파스텔 색상의 욕실 기물을 소개해요.</p><a class="item-link" href="https://thewatermonopoly.com/products/range/rockwell/all" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="092"><div class="product-copy"><div class="item-heading"><h3>비비드 컬러 수전</h3><p class="company">Fantini 판티니</p></div>
+    <p class="info">욕실 브랜드 추천 영상. 색이 선명한 수전 참고.</p><a class="item-link" href="https://www.fantini.it/en-ww/find-products" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="093"><div class="product-copy"><div class="item-heading"><h3>이탈리아 욕실 제품</h3><p class="company">Antonio Lupi 안토니오 루피</p></div>
+    <p class="info">욕실 브랜드 추천 영상. 표기가 있어요.</p><a class="item-link" href="https://www.antoniolupi.it/en/products/sinks" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="135"><figure><a class="product-photo" href="assets/p135.webp" target="_blank" rel="noopener noreferrer" aria-label="욕실 자재·액세서리 사진 크게 보기"><img src="assets/p135.webp" alt="욕실 자재·액세서리" width="315" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>욕실 자재·액세서리</h3><p class="company">시오튜 Siotu</p></div>
+    <p class="info">다채로운 색의 수전, 거울, 수납장·타일이 나오는 광고.</p><a class="item-link" href="https://www.instagram.com/siotu_official/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card" data-item="138"><div class="product-copy"><div class="item-heading"><h3>주방 싱크 수전 비교</h3><p class="company">한스그로헤 · 라우체</p></div>
+    <p class="price">캡처 비교 예시 1,200,000원·440,000원</p><p class="info">게시물에서 한스그로헤 수전과 라우체 피오를 비교해요. 한스그로헤 품번은 보이지 않아요.</p><a class="item-link" href="https://m.kuche.co.kr/product/%EB%9D%BC%EC%9A%B0%EC%B2%B4-%ED%94%BC%EC%98%A4-tm0030n-%EB%AC%B4%EA%B4%91-%EB%8B%88%EC%BC%88-%ED%8F%AD%ED%8F%AC-%EC%88%98%EC%A0%84/1930/category/86/display/1/" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="157"><figure><a class="product-photo" href="assets/p157.webp" target="_blank" rel="noopener noreferrer" aria-label="기둥형 세면대와 슬림 펜던트 사진 크게 보기"><img src="assets/p157.webp" alt="기둥형 세면대와 슬림 펜던트" width="720" height="568" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>기둥형 세면대와 슬림 펜던트</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">돌 질감의 독립형 세면대와 천장에서 내려오는 슬림 조명이 보이는 욕실 참고.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EA%B8%B0%EB%91%A5%ED%98%95+%EC%84%B8%EB%A9%B4%EB%8C%80%EC%99%80+%EC%8A%AC%EB%A6%BC+%ED%8E%9C%EB%8D%98%ED%8A%B8" target="_blank" rel="noopener noreferrer">비슷한 제품 검색</a></div></article>
+<article class="product-card has-photo" data-item="194"><figure><a class="product-photo" href="assets/p194.webp" target="_blank" rel="noopener noreferrer" aria-label="욕실 거울·수납장 모듈 사진 크게 보기"><img src="assets/p194.webp" alt="욕실 거울·수납장 모듈" width="435" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>욕실 거울·수납장 모듈</h3><p class="company">그레이바스 GRAYBATH</p></div>
+    <p class="info">화이트·우드·블루 톤 벽면 수납과 거울 조합 광고. 모델명은 보이지 않아요.</p><a class="item-link" href="https://www.instagram.com/graybath_official/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="215"><figure><a class="product-photo" href="assets/p215.webp" target="_blank" rel="noopener noreferrer" aria-label="욕실용품·수전 판매처 사진 크게 보기"><img src="assets/p215.webp" alt="욕실용품·수전 판매처" width="720" height="181" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>욕실용품·수전 판매처</h3><p class="company">온바스 ONBATH · 하라디자인 HARA</p></div>
+    <p class="info">온바스에서 필로토·아메리칸스탠다드·이든바스 등 브랜드와 세면기·욕조를 소개해요. 하라 화면에는 EK-6001NBM 무광 니켈 6-way 주방 수전이 보여요.</p><a class="item-link" href="https://hara365.com/category/%EC%97%90%EB%96%BC%EB%A5%B4%EB%85%B8/369" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="materials" data-category="시공·도어·하드웨어" aria-labelledby="materials-title">
     <div class="section-head"><h2 id="materials-title">시공·도어·하드웨어</h2><p class="count">19개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>수제 가구 손잡이</h3><p class="company">오영민제작소</p></div>
-    <p class="info">금속 가공 및 핸드메이드 손잡이.</p><a class="item-link" href="https://link.inpock.co.kr/50min" rel="noreferrer">관련 페이지 · link.inpock.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>장식형 손잡이와 가구 하드웨어</h3><p class="company">PullCast</p></div>
-    <p class="info">금속 장식 손잡이 모음. 여러 도면이 함께 나와 개별 치수는 제품별 확인이 필요해요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>디자인 도어·중문</h3><p class="company">이노핸즈 INOHANDS</p></div>
-    <p class="info">슬라이딩, 양방향 여닫이, 자동문 무선 터치 스위치, 패브릭 접합 유리(화이트·베이지·딥브라운)를 소개해요.</p><a class="item-link" href="https://link.inpock.co.kr/inohands" rel="noreferrer">관련 페이지 · link.inpock.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>주방 리모델링 키친 솔루션</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
-    <p class="info">광고에 ‘3일 만에 완성’과 입주 예정일 선택·견적 문의가 있어요. 공사 기간은 광고 표기예요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>홈스타일링 의뢰 사례</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">스레드에서 직접 작업했다고 소개한 공간 사진. 업체 상호와 가격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>수입 손잡이·후크</h3><p class="company">SALT TAP 솔트탭 · 편집숍</p></div>
-    <p class="info">문 손잡이, 가구 손잡이, 후크. 프로필에 해외 직배송과 스토어 톡톡 문의가 안내돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>거실·서재 홈스타일링</h3><p class="company">인테리어티쳐 Interior Teacher</p></div>
-    <p class="info">비어 있는 거실에 서재와 거실 가구를 배치한 비포·애프터 광고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>511NI 문손잡이 · 주문형 가구손잡이</h3><p class="company">도무스 · 오영민제작소</p></div>
-    <p class="info">구축 아파트 시공 사례의 자재 목록에 두 업체와 모델이 적혀 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>디아망 PR002-01 벽지 · ES160 필름</h3><p class="company">LX하우시스</p></div>
-    <p class="info">구축 아파트 시공 사례에 적힌 벽지와 인테리어 필름 품번.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>타일·도기·수전 자재</h3><p class="company">해시소싱 · 아티세라믹</p></div>
-    <p class="info">게시자 경험담에서 해시소싱은 하남의 타일·수전 상담처, 아티세라믹은 송도의 상판·타일·도기 업체로 소개돼요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>문손잡이·벽 마감재·홈바 마감 비교</h3><p class="company">올리바리 · 도무스 · LX · 예림</p></div>
-    <p class="info">작성자 예시에서 손잡이 개당 올리바리 77만원·도무스 6만 6천원. 테라코타 타일과 LX 테라코타 느낌 벽지, 세라믹 빅슬랩과 예림 Lux 팔라디나 도어재를 비교했어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Apfel 중문 손잡이</h3><p class="company">오영민제작소 · 영림 협업</p></div>
-    <p class="info">영림 연구원과 만든다고 소개한 게시물. 원형 손잡이와 금속 플레이트가 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>자작 우드 패턴 제작 가구 마감재</h3><p class="company">한솔홈데코</p></div>
-    <p class="info">한솔홈데코 광고. 밝은 자작나무 패턴의 면재와 검정 원형 손잡이 적용 참고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>플레이트형·볼형 가구 손잡이</h3><p class="company">오영민제작소</p></div>
-    <p class="info">국내 제작 손잡이 추천. 가격표가 영상 자막과 겹쳐 개별 옵션 가격을 연결하기 어려워요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>방문용·가구용 손잡이</h3><p class="company">코지인빌 Cozy in Vill</p></div>
-    <p class="info">세라믹 방문 손잡이, 일자형·볼형·히든 사각 롱·보니 라운드 1홀 손잡이. 캡처 예시 보니 라운드 3,900원, 히든 사각 롱 5,800원, 볼 실버 무광 6,400원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>BOUQ Mass Handle · Boulder Knob · DAN Wall Hook · Piece 307 T Knob</h3><p class="company">피스 오브 오리지널 Piece of Original</p></div>
-    <p class="price">198,000원 · 33,000원 · 74,000원 · 28,000원</p><p class="info">앞 순서대로 강화도어 손잡이, 노브, 벽걸이 후크, T형 노브의 캡처 표시가예요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>황동 손잡이</h3><p class="company">그립어라운드 Grip Around</p></div>
-    <p class="info">황동 소재의 장식형 손잡이 여러 종류가 영상에 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>French Ceramic Handle</h3><p class="company">솔트탭 SALT TAP</p></div>
-    <p class="price">사각 58,000원 · 일반 51,000원</p><p class="info">빈티지·프렌치 스타일 추천 영상의 세라믹 가구 손잡이. 화면에는 별도의 황동·실버 손잡이도 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>수작업 주물 손잡이</h3><p class="company">BH WORKS 비에이치웍스</p></div>
-    <p class="price">DP 7 AL 73,000원 · DP Button BR 48,000원</p><p class="info">알루미늄·황동 주물 가구 및 문 손잡이. 화면에 DP Rail AL, DP 7B BR 등 다른 모델도 보여요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="016"><figure><a class="product-photo" href="assets/p016.webp" target="_blank" rel="noopener noreferrer" aria-label="수제 가구 손잡이 사진 크게 보기"><img src="assets/p016.webp" alt="수제 가구 손잡이" width="720" height="361" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>수제 가구 손잡이</h3><p class="company">오영민제작소</p></div>
+    <p class="info">금속 가공 및 핸드메이드 손잡이.</p><a class="item-link" href="https://50min.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="021"><figure><a class="product-photo" href="assets/p021.webp" target="_blank" rel="noopener noreferrer" aria-label="장식형 손잡이와 가구 하드웨어 사진 크게 보기"><img src="assets/p021.webp" alt="장식형 손잡이와 가구 하드웨어" width="720" height="406" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>장식형 손잡이와 가구 하드웨어</h3><p class="company">PullCast</p></div>
+    <p class="info">금속 장식 손잡이 모음. 여러 도면이 함께 나와 개별 치수는 제품별 확인이 필요해요.</p><a class="item-link" href="https://www.pullcast.eu/blog/discover-pullcast-new-catalogue-and-redefine-luxury-in-detail/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="040"><figure><a class="product-photo" href="assets/p040.webp" target="_blank" rel="noopener noreferrer" aria-label="디자인 도어·중문 사진 크게 보기"><img src="assets/p040.webp" alt="디자인 도어·중문" width="720" height="303" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>디자인 도어·중문</h3><p class="company">이노핸즈 INOHANDS</p></div>
+    <p class="info">슬라이딩, 양방향 여닫이, 자동문 무선 터치 스위치, 패브릭 접합 유리(화이트·베이지·딥브라운)를 소개해요.</p><a class="item-link" href="https://inohands.com/door.php" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="051"><figure><a class="product-photo" href="assets/p051.webp" target="_blank" rel="noopener noreferrer" aria-label="주방 리모델링 키친 솔루션 사진 크게 보기"><img src="assets/p051.webp" alt="주방 리모델링 키친 솔루션" width="720" height="585" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>주방 리모델링 키친 솔루션</h3><p class="company">MMK Museum of Modern Kitchen</p></div>
+    <p class="info">광고에 ‘3일 만에 완성’과 입주 예정일 선택·견적 문의가 있어요. 공사 기간은 광고 표기예요.</p><a class="item-link" href="https://www.museumofmodernkitchen.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="071"><figure><a class="product-photo" href="assets/p071.webp" target="_blank" rel="noopener noreferrer" aria-label="홈스타일링 의뢰 사례 사진 크게 보기"><img src="assets/p071.webp" alt="홈스타일링 의뢰 사례" width="566" height="486" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>홈스타일링 의뢰 사례</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">스레드에서 직접 작업했다고 소개한 공간 사진. 업체 상호와 가격은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%ED%99%88%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81+%EC%9D%98%EB%A2%B0+%EC%82%AC%EB%A1%80" target="_blank" rel="noopener noreferrer">비슷한 제품 검색</a></div></article>
+<article class="product-card has-photo" data-item="073"><figure><a class="product-photo" href="assets/p073.webp" target="_blank" rel="noopener noreferrer" aria-label="수입 손잡이·후크 사진 크게 보기"><img src="assets/p073.webp" alt="수입 손잡이·후크" width="428" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>수입 손잡이·후크</h3><p class="company">SALT TAP 솔트탭 · 편집숍</p></div>
+    <p class="info">문 손잡이, 가구 손잡이, 후크. 프로필에 해외 직배송과 스토어 톡톡 문의가 안내돼요.</p><a class="item-link" href="https://item.gmarket.co.kr/Item?goodsCode=4804900023" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="081"><figure><a class="product-photo" href="assets/p081.webp" target="_blank" rel="noopener noreferrer" aria-label="거실·서재 홈스타일링 사진 크게 보기"><img src="assets/p081.webp" alt="거실·서재 홈스타일링" width="648" height="486" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>거실·서재 홈스타일링</h3><p class="company">인테리어티쳐 Interior Teacher</p></div>
+    <p class="info">비어 있는 거실에 서재와 거실 가구를 배치한 비포·애프터 광고.</p><a class="item-link" href="https://interiorteacher.com/home" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="083"><figure><a class="product-photo" href="assets/p083.webp" target="_blank" rel="noopener noreferrer" aria-label="도무스 511NI 제품 사진 사진 크게 보기"><img src="assets/p083.webp" alt="도무스 511NI 제품 사진" width="500" height="350" loading="lazy" decoding="async"></a><figcaption>도무스 511NI 제품 사진</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>511NI 문손잡이 · 주문형 가구손잡이</h3><p class="company">도무스 · 오영민제작소</p></div>
+    <p class="info">구축 아파트 시공 사례의 자재 목록에 두 업체와 모델이 적혀 있어요.</p><a class="item-link" href="https://store.ohou.se/goods/2133881" target="_blank" rel="noopener noreferrer">도무스 511NI 판매처</a></div></article>
+<article class="product-card has-photo" data-item="084"><figure><a class="product-photo" href="assets/p084.webp" target="_blank" rel="noopener noreferrer" aria-label="디아망 PR002-01 벽지 사진 크게 보기"><img src="assets/p084.webp" alt="디아망 PR002-01 벽지" width="402" height="402" loading="lazy" decoding="async"></a><figcaption>디아망 PR002-01 벽지</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>디아망 PR002-01 벽지 · ES160 필름</h3><p class="company">LX하우시스</p></div>
+    <p class="info">구축 아파트 시공 사례에 적힌 벽지와 인테리어 필름 품번.</p><a class="item-link" href="https://www.j-flooring.co.kr/product/detail.html?cate_no=24&amp;display_group=1&amp;product_no=22194" target="_blank" rel="noopener noreferrer">PR002-01 벽지 판매처</a></div></article>
+<article class="product-card has-photo" data-item="107"><figure><a class="product-photo" href="assets/p107.webp" target="_blank" rel="noopener noreferrer" aria-label="타일·도기·수전 자재 사진 크게 보기"><img src="assets/p107.webp" alt="타일·도기·수전 자재" width="490" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>타일·도기·수전 자재</h3><p class="company">해시소싱 · 아티세라믹</p></div>
+    <p class="info">게시자 경험담에서 해시소싱은 하남의 타일·수전 상담처, 아티세라믹은 송도의 상판·타일·도기 업체로 소개돼요.</p><a class="item-link" href="https://a-ticera.co.kr/main/index.php" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="136"><div class="product-copy"><div class="item-heading"><h3>문손잡이·벽 마감재·홈바 마감 비교</h3><p class="company">올리바리 · 도무스 · LX · 예림</p></div>
+    <p class="info">작성자 예시에서 손잡이 개당 올리바리 77만원·도무스 6만 6천원. 테라코타 타일과 LX 테라코타 느낌 벽지, 세라믹 빅슬랩과 예림 Lux 팔라디나 도어재를 비교했어요.</p><a class="item-link" href="https://www.olivari.it/en/door-handles/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="147"><figure><a class="product-photo" href="assets/p147.webp" target="_blank" rel="noopener noreferrer" aria-label="Apfel 중문 손잡이 사진 크게 보기"><img src="assets/p147.webp" alt="Apfel 중문 손잡이" width="248" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Apfel 중문 손잡이</h3><p class="company">오영민제작소 · 영림 협업</p></div>
+    <p class="info">영림 연구원과 만든다고 소개한 게시물. 원형 손잡이와 금속 플레이트가 보여요.</p><a class="item-link" href="https://50min.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="202"><figure><a class="product-photo" href="assets/p202.webp" target="_blank" rel="noopener noreferrer" aria-label="자작 우드 패턴 제작 가구 마감재 사진 크게 보기"><img src="assets/p202.webp" alt="자작 우드 패턴 제작 가구 마감재" width="708" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>자작 우드 패턴 제작 가구 마감재</h3><p class="company">한솔홈데코</p></div>
+    <p class="info">한솔홈데코 광고. 밝은 자작나무 패턴의 면재와 검정 원형 손잡이 적용 참고.</p><a class="item-link" href="https://www.hansolhomedeco.co.kr/home/product/prd05/prd05.jsp" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="213"><figure><a class="product-photo" href="assets/p213.webp" target="_blank" rel="noopener noreferrer" aria-label="플레이트형·볼형 가구 손잡이 사진 크게 보기"><img src="assets/p213.webp" alt="플레이트형·볼형 가구 손잡이" width="720" height="361" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>플레이트형·볼형 가구 손잡이</h3><p class="company">오영민제작소</p></div>
+    <p class="info">국내 제작 손잡이 추천. 가격표가 영상 자막과 겹쳐 개별 옵션 가격을 연결하기 어려워요.</p><a class="item-link" href="https://50min.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="214"><figure><a class="product-photo" href="assets/p214.webp" target="_blank" rel="noopener noreferrer" aria-label="방문용·가구용 손잡이 사진 크게 보기"><img src="assets/p214.webp" alt="방문용·가구용 손잡이" width="720" height="342" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>방문용·가구용 손잡이</h3><p class="company">코지인빌 Cozy in Vill</p></div>
+    <p class="info">세라믹 방문 손잡이, 일자형·볼형·히든 사각 롱·보니 라운드 1홀 손잡이. 캡처 예시 보니 라운드 3,900원, 히든 사각 롱 5,800원, 볼 실버 무광 6,400원.</p><a class="item-link" href="https://www.cozyinvill.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="217"><figure><a class="product-photo" href="assets/p217.webp" target="_blank" rel="noopener noreferrer" aria-label="BOUQ Mass Handle · Boulder Knob · DAN Wall Hook · Piece 307 T Knob 사진 크게 보기"><img src="assets/p217.webp" alt="BOUQ Mass Handle · Boulder Knob · DAN Wall Hook · Piece 307 T Knob" width="720" height="266" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>BOUQ Mass Handle · Boulder Knob · DAN Wall Hook · Piece 307 T Knob</h3><p class="company">피스 오브 오리지널 Piece of Original</p></div>
+    <p class="price">198,000원 · 33,000원 · 74,000원 · 28,000원</p><p class="info">앞 순서대로 강화도어 손잡이, 노브, 벽걸이 후크, T형 노브의 캡처 표시가예요.</p><a class="item-link" href="https://pieceoforiginal.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="218"><figure><a class="product-photo" href="assets/p218.webp" target="_blank" rel="noopener noreferrer" aria-label="황동 손잡이 사진 크게 보기"><img src="assets/p218.webp" alt="황동 손잡이" width="720" height="390" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>황동 손잡이</h3><p class="company">그립어라운드 Grip Around</p></div>
+    <p class="info">황동 소재의 장식형 손잡이 여러 종류가 영상에 보여요.</p><a class="item-link" href="https://www.instagram.com/grip.around_official/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="219"><figure><a class="product-photo" href="assets/p219.webp" target="_blank" rel="noopener noreferrer" aria-label="French Ceramic Handle 사진 크게 보기"><img src="assets/p219.webp" alt="French Ceramic Handle" width="720" height="349" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>French Ceramic Handle</h3><p class="company">솔트탭 SALT TAP</p></div>
+    <p class="price">사각 58,000원 · 일반 51,000원</p><p class="info">빈티지·프렌치 스타일 추천 영상의 세라믹 가구 손잡이. 화면에는 별도의 황동·실버 손잡이도 있어요.</p><a class="item-link" href="https://smartstore.naver.com/sttp" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="220"><figure><a class="product-photo" href="assets/p220.webp" target="_blank" rel="noopener noreferrer" aria-label="수작업 주물 손잡이 사진 크게 보기"><img src="assets/p220.webp" alt="수작업 주물 손잡이" width="720" height="250" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>수작업 주물 손잡이</h3><p class="company">BH WORKS 비에이치웍스</p></div>
+    <p class="price">DP 7 AL 73,000원 · DP Button BR 48,000원</p><p class="info">알루미늄·황동 주물 가구 및 문 손잡이. 화면에 DP Rail AL, DP 7B BR 등 다른 모델도 보여요.</p><a class="item-link" href="https://www.bhworks.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="kitchen" data-category="주방·식기" aria-labelledby="kitchen-title">
     <div class="section-head"><h2 id="kitchen-title">주방·식기</h2><p class="count">11개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>주방 수납·정리용품</h3><p class="company">디애플하우스</p></div>
-    <p class="price">건조대 29,000원 · 텀블러 7,000원 · 자석 양념랙 24,000원</p><p class="info">길이 조절형 304 스테인리스 건조대, 플리츠 내열유리 텀블러 550·750mL, 화이트 마그네틱 양념랙의 캡처 할인가예요. 3구 미니 수납 케이스, 그라인더 청소솔, 주방 파티션 패널도 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>엠마 키친크로스·대나무 젓가락 받침</h3><p class="company">쿠진</p></div>
-    <p class="price">연근 젓가락 받침 7,900원</p><p class="info">화면의 받침 정상가 8,800원. 식탁 소품 추천 영상이며 행주 가격은 잘려 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Green Tool 실리콘 조리도구 3종</h3><p class="company">에바솔로 EVA SOLO · 판매처 프롬더스카이</p></div>
-    <p class="price">135,700원</p><p class="info">국자, 뒤집개, 라지 서빙스푼 구성. 판매 화면에 식기세척기 사용 가능으로 표시됐어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>나폴레옹 디저트 커트러리</h3><p class="company">EME 이엠이 · 판매처 보나엣홈, 키친초이스</p></div>
-    <p class="price">티타임 10P 68,000원 · 디저트 3종 22,000원</p><p class="info">10P는 케이크 포크와 커피 스푼 구성. 화면의 보나엣홈 5% 쿠폰가 64,600원(배송 3,500원), 키친초이스 디저트 3종 배송 3,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>주방 후드</h3><p class="company">쿠체</p></div>
-    <p class="info">시공 자재 구매 경험담에 주방 후드 업체로 언급돼요. 모델은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>흰색 도자 식기</h3><p class="company">제이엘꼬게 J.L Coquet</p></div>
-    <p class="info">프랑스 브랜드 소개 영상. 원형 접시와 볼이 한 화면에 보여요. 라인명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>스테인리스 믹싱볼</h3><p class="company">벨라쿠진</p></div>
-    <p class="info">영상 속 실버 톤 조리용 볼. 모델명·용량은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>스테인리스 주방 소품</h3><p class="company">알레시 Alessi</p></div>
-    <p class="info">영상 자막에서 알레시를 확인할 수 있어요. 구체 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>원형 유리 그릇</h3><p class="company">오유글라스워크</p></div>
-    <p class="info">유리 식기 소개 영상의 상호 표기. 제품명과 규격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>유리 접시</h3><p class="company">유리공예 작품</p></div>
-    <p class="info">투명 유리 접시에 과일을 담은 사용 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>푸른빛 유리 플레이트</h3><p class="company">July Orchid</p></div>
-    <p class="info">청록색에서 파랑으로 옅게 바뀌는 얕은 접시. 제품명과 규격은 보이지 않아요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="004"><figure><a class="product-photo" href="assets/p004.webp" target="_blank" rel="noopener noreferrer" aria-label="주방 수납·정리용품 사진 크게 보기"><img src="assets/p004.webp" alt="주방 수납·정리용품" width="389" height="409" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>주방 수납·정리용품</h3><p class="company">디애플하우스</p></div>
+    <p class="price">건조대 29,000원 · 텀블러 7,000원 · 자석 양념랙 24,000원</p><p class="info">길이 조절형 304 스테인리스 건조대, 플리츠 내열유리 텀블러 550·750mL, 화이트 마그네틱 양념랙의 캡처 할인가예요. 3구 미니 수납 케이스, 그라인더 청소솔, 주방 파티션 패널도 보여요.</p><a class="item-link" href="https://www.theapplehouse.co.kr/product/list.html?cate_no=139" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="005"><figure><a class="product-photo" href="assets/p005.webp" target="_blank" rel="noopener noreferrer" aria-label="엠마 키친크로스·대나무 젓가락 받침 사진 크게 보기"><img src="assets/p005.webp" alt="엠마 키친크로스·대나무 젓가락 받침" width="495" height="384" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>엠마 키친크로스·대나무 젓가락 받침</h3><p class="company">쿠진</p></div>
+    <p class="price">연근 젓가락 받침 7,900원</p><p class="info">화면의 받침 정상가 8,800원. 식탁 소품 추천 영상이며 행주 가격은 잘려 있어요.</p><a class="item-link" href="https://cusine.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="010"><figure><a class="product-photo" href="assets/p010.webp" target="_blank" rel="noopener noreferrer" aria-label="Green Tool 실리콘 조리도구 3종 사진 크게 보기"><img src="assets/p010.webp" alt="Green Tool 실리콘 조리도구 3종" width="581" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Green Tool 실리콘 조리도구 3종</h3><p class="company">에바솔로 EVA SOLO · 판매처 프롬더스카이</p></div>
+    <p class="price">135,700원</p><p class="info">국자, 뒤집개, 라지 서빙스푼 구성. 판매 화면에 식기세척기 사용 가능으로 표시됐어요.</p><a class="item-link" href="https://www.evatrio.com/en/kitchenware/whisks-ladles" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="023"><figure><a class="product-photo" href="assets/p023.webp" target="_blank" rel="noopener noreferrer" aria-label="나폴레옹 디저트 커트러리 사진 크게 보기"><img src="assets/p023.webp" alt="나폴레옹 디저트 커트러리" width="401" height="384" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>나폴레옹 디저트 커트러리</h3><p class="company">EME 이엠이 · 판매처 보나엣홈, 키친초이스</p></div>
+    <p class="price">티타임 10P 68,000원 · 디저트 3종 22,000원</p><p class="info">10P는 케이크 포크와 커피 스푼 구성. 화면의 보나엣홈 5% 쿠폰가 64,600원(배송 3,500원), 키친초이스 디저트 3종 배송 3,000원.</p><a class="item-link" href="https://www.eme-posaterie.it/Product-1/Napoleon" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="108"><figure><a class="product-photo" href="assets/p108.webp" target="_blank" rel="noopener noreferrer" aria-label="쿠체에서 판매하는 후드 예시 사진 크게 보기"><img src="assets/p108.webp" alt="쿠체에서 판매하는 후드 예시" width="300" height="300" loading="lazy" decoding="async"></a><figcaption>쿠체에서 판매하는 후드 예시</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>주방 후드</h3><p class="company">쿠체</p></div>
+    <p class="info">시공 자재 구매 경험담에 주방 후드 업체로 언급돼요. 모델은 보이지 않아요.</p><a class="item-link" href="https://kuche.co.kr/category/%ED%86%B5%ED%9B%84%EB%93%9C/467/" target="_blank" rel="noopener noreferrer">쿠체 후드 판매 목록</a></div></article>
+<article class="product-card has-photo" data-item="111"><figure><a class="product-photo" href="assets/p111.webp" target="_blank" rel="noopener noreferrer" aria-label="흰색 도자 식기 사진 크게 보기"><img src="assets/p111.webp" alt="흰색 도자 식기" width="720" height="294" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>흰색 도자 식기</h3><p class="company">제이엘꼬게 J.L Coquet</p></div>
+    <p class="info">프랑스 브랜드 소개 영상. 원형 접시와 볼이 한 화면에 보여요. 라인명은 보이지 않아요.</p><a class="item-link" href="https://jlcoquet.com/en" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="112"><figure><a class="product-photo" href="assets/p112.webp" target="_blank" rel="noopener noreferrer" aria-label="스테인리스 믹싱볼 사진 크게 보기"><img src="assets/p112.webp" alt="스테인리스 믹싱볼" width="690" height="543" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>스테인리스 믹싱볼</h3><p class="company">벨라쿠진</p></div>
+    <p class="info">영상 속 실버 톤 조리용 볼. 모델명·용량은 보이지 않아요.</p><a class="item-link" href="https://litt.ly/bellacuisine" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="113"><figure><a class="product-photo" href="assets/p113.webp" target="_blank" rel="noopener noreferrer" aria-label="스테인리스 주방 소품 사진 크게 보기"><img src="assets/p113.webp" alt="스테인리스 주방 소품" width="720" height="341" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>스테인리스 주방 소품</h3><p class="company">알레시 Alessi</p></div>
+    <p class="info">영상 자막에서 알레시를 확인할 수 있어요. 구체 모델명은 보이지 않아요.</p><a class="item-link" href="https://us.alessi.com/collections/steel-selection" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="181"><figure><a class="product-photo" href="assets/p181.webp" target="_blank" rel="noopener noreferrer" aria-label="원형 유리 그릇 사진 크게 보기"><img src="assets/p181.webp" alt="원형 유리 그릇" width="382" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>원형 유리 그릇</h3><p class="company">오유글라스워크</p></div>
+    <p class="info">유리 식기 소개 영상의 상호 표기. 제품명과 규격은 보이지 않아요.</p><a class="item-link" href="https://m.ouglasswork.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="182"><figure><a class="product-photo" href="assets/p182.webp" target="_blank" rel="noopener noreferrer" aria-label="유리 접시 사진 크게 보기"><img src="assets/p182.webp" alt="유리 접시" width="627" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>유리 접시</h3><p class="company">유리공예 작품</p></div>
+    <p class="info">투명 유리 접시에 과일을 담은 사용 사례.</p><a class="item-link" href="https://twl-shop.com/category/%EC%9D%B4%EC%A7%80%EC%9D%80/1019/" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="183"><figure><a class="product-photo" href="assets/p183.webp" target="_blank" rel="noopener noreferrer" aria-label="푸른빛 유리 플레이트 사진 크게 보기"><img src="assets/p183.webp" alt="푸른빛 유리 플레이트" width="720" height="526" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>푸른빛 유리 플레이트</h3><p class="company">July Orchid</p></div>
+    <p class="info">청록색에서 파랑으로 옅게 바뀌는 얕은 접시. 제품명과 규격은 보이지 않아요.</p><a class="item-link" href="https://www.julyorchid.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="decor" data-category="생활소품·패브릭" aria-labelledby="decor-title">
     <div class="section-head"><h2 id="decor-title">생활소품·패브릭</h2><p class="count">13개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>리빙 페어에 나온 조명·시계·소품</h3><p class="company">피아바 FIABA</p></div>
-    <p class="info">온라인 행사 기간은 2025.02.26~03.09로 표시됐어요. 개별 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>빈티지 가구·오브제 편집숍</h3><p class="company">미미화 컬렉션</p></div>
-    <p class="info">가구·예술품·오브제를 소개하고 메시지로 구매·위탁 문의를 받아요.</p><a class="item-link" href="https://mimihwacollection.com/" rel="noreferrer">관련 페이지 · mimihwacollection.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>홈오피스 조명·리빙 소품</h3><p class="company">르위켄 Le Weekend · 리빙 편집숍</p></div>
-    <p class="info">각도 조절형 데스크 램프가 보이는 ‘감각적인 홈오피스’ 기획전.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>타월 세트·침구·패브릭</h3><p class="company">꼬또네 Cotone</p></div>
-    <p class="info">브랜드 프로필에 타월 세트와 쇼룸·스타일링 안내가 보여요.</p><a class="item-link" href="https://linktr.ee/cotone" rel="noreferrer">관련 페이지 · linktr.ee</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>디자인 제품·전시 공간</h3><p class="company">PARTS 파츠</p></div>
-    <p class="info">브랜드 프로필에 도산대로 237 쇼룸 정보와 협업·제품 콘텐츠가 보여요.</p><a class="item-link" href="https://linktr.ee/parts.kr" rel="noreferrer">관련 페이지 · linktr.ee</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Minimal Tissue Box</h3><p class="company">콘크리트파라다이스 · 판매 광고</p></div>
-    <p class="info">화이트·그레이·네이비·블랙, 일본 제조 표기. 제조사나 가격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>TAKT·mono·POTT 공식 수입 쇼룸</h3><p class="company">뮤토모 아트 프로젝트 MUTOMO</p></div>
-    <p class="info">쇼룸 예약 및 수입 브랜드 안내가 프로필에 보여요.</p><a class="item-link" href="https://www.mu-tomo.com/" rel="noreferrer">관련 페이지 · mu-tomo.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>홈 패브릭</h3><p class="company">곤히 Gonhee</p></div>
-    <p class="info">사진에 Film chiffon 표기. 패브릭 브랜드 소개 영상의 캡처.</p><a class="item-link" href="https://www.gonhee.co.kr/" rel="noreferrer">관련 페이지 · gonhee.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>타월·홈 패브릭</h3><p class="company">Tekla 테클라</p></div>
-    <p class="info">프로필의 홈웨어 제품 참고.</p><a class="item-link" href="https://teklafabrics.com/" rel="noreferrer">관련 페이지 · teklafabrics.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>침구·홈 패브릭</h3><p class="company">FINCA 핀카</p></div>
-    <p class="info">프로필에서 Layered Bed와 패턴 패브릭을 볼 수 있어요.</p><a class="item-link" href="https://finca.kr/" rel="noreferrer">관련 페이지 · finca.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>테이블 클락</h3><p class="company">Arne Jacobsen 아르네 야콥센 · 디자인 표기</p></div>
-    <p class="info">영상에서 파란색 계열 테두리의 탁상시계를 소개해요. 정확한 시리즈와 제조사는 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>베개</h3><p class="company">Casper 캐스퍼</p></div>
-    <p class="info">영상 자막에 브랜드와 베개가 적혀 있어요. 라인과 규격은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>리빙 브랜드 영상</h3><p class="company">ferm LIVING</p></div>
-    <p class="info">브랜드명이 보이는 영상 표지. 특정 모델은 확인할 수 없어요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="001"><figure><a class="product-photo" href="assets/p001.webp" target="_blank" rel="noopener noreferrer" aria-label="리빙 페어에 나온 조명·시계·소품 사진 크게 보기"><img src="assets/p001.webp" alt="리빙 페어에 나온 조명·시계·소품" width="720" height="274" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>리빙 페어에 나온 조명·시계·소품</h3><p class="company">피아바 FIABA</p></div>
+    <p class="info">온라인 행사 기간은 2025.02.26~03.09로 표시됐어요. 개별 모델명은 보이지 않아요.</p><a class="item-link" href="https://fiaba.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="011"><figure><a class="product-photo" href="assets/p011.webp" target="_blank" rel="noopener noreferrer" aria-label="빈티지 가구·오브제 편집숍 사진 크게 보기"><img src="assets/p011.webp" alt="빈티지 가구·오브제 편집숍" width="378" height="306" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>빈티지 가구·오브제 편집숍</h3><p class="company">미미화 컬렉션</p></div>
+    <p class="info">가구·예술품·오브제를 소개하고 메시지로 구매·위탁 문의를 받아요.</p><a class="item-link" href="https://mimihwacollection.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="049"><figure><a class="product-photo" href="assets/p049.webp" target="_blank" rel="noopener noreferrer" aria-label="홈오피스 조명·리빙 소품 사진 크게 보기"><img src="assets/p049.webp" alt="홈오피스 조명·리빙 소품" width="679" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>홈오피스 조명·리빙 소품</h3><p class="company">르위켄 Le Weekend · 리빙 편집숍</p></div>
+    <p class="info">각도 조절형 데스크 램프가 보이는 ‘감각적인 홈오피스’ 기획전.</p><a class="item-link" href="https://leweekend.co.kr/main/html.php?htmid=add%2FEvent.html" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="095"><figure><a class="product-photo" href="assets/p095.webp" target="_blank" rel="noopener noreferrer" aria-label="타월 세트·침구·패브릭 사진 크게 보기"><img src="assets/p095.webp" alt="타월 세트·침구·패브릭" width="720" height="350" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>타월 세트·침구·패브릭</h3><p class="company">꼬또네 Cotone</p></div>
+    <p class="info">브랜드 프로필에 타월 세트와 쇼룸·스타일링 안내가 보여요.</p><a class="item-link" href="https://www.cotone.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="103"><figure><a class="product-photo" href="assets/p103.webp" target="_blank" rel="noopener noreferrer" aria-label="디자인 제품·전시 공간 사진 크게 보기"><img src="assets/p103.webp" alt="디자인 제품·전시 공간" width="366" height="563" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>디자인 제품·전시 공간</h3><p class="company">PARTS 파츠</p></div>
+    <p class="info">브랜드 프로필에 도산대로 237 쇼룸 정보와 협업·제품 콘텐츠가 보여요.</p><a class="item-link" href="https://linktr.ee/parts.kr" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="121"><figure><a class="product-photo" href="assets/p121.webp" target="_blank" rel="noopener noreferrer" aria-label="Minimal Tissue Box 사진 크게 보기"><img src="assets/p121.webp" alt="Minimal Tissue Box" width="720" height="578" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Minimal Tissue Box</h3><p class="company">콘크리트파라다이스 · 판매 광고</p></div>
+    <p class="info">화이트·그레이·네이비·블랙, 일본 제조 표기. 제조사나 가격은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4+Minimal+Tissue+Box" target="_blank" rel="noopener noreferrer">업체·제품명으로 검색</a></div></article>
+<article class="product-card" data-item="125"><div class="product-copy"><div class="item-heading"><h3>TAKT·mono·POTT 공식 수입 쇼룸</h3><p class="company">뮤토모 아트 프로젝트 MUTOMO</p></div>
+    <p class="info">쇼룸 예약 및 수입 브랜드 안내가 프로필에 보여요.</p><a class="item-link" href="https://www.mu-tomo.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="126"><figure><a class="product-photo" href="assets/p126.webp" target="_blank" rel="noopener noreferrer" aria-label="곤히 Film Effect Chiffon 커튼 사진 크게 보기"><img src="assets/p126.webp" alt="곤히 Film Effect Chiffon 커튼" width="400" height="600" loading="lazy" decoding="async"></a><figcaption>곤히 Film Effect Chiffon 커튼</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>홈 패브릭</h3><p class="company">곤히 Gonhee</p></div>
+    <p class="info">사진에 Film chiffon 표기. 패브릭 브랜드 소개 영상의 캡처.</p><a class="item-link" href="https://gonhee.co.kr/category/%EC%BB%A4%ED%8A%BC/35/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="127"><figure><a class="product-photo" href="assets/p127.webp" target="_blank" rel="noopener noreferrer" aria-label="Tekla 공식 패브릭 예시 사진 크게 보기"><img src="assets/p127.webp" alt="Tekla 공식 패브릭 예시" width="480" height="600" loading="lazy" decoding="async"></a><figcaption>Tekla 공식 패브릭 예시</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>타월·홈 패브릭</h3><p class="company">Tekla 테클라</p></div>
+    <p class="info">프로필의 홈웨어 제품 참고.</p><a class="item-link" href="https://teklafabrics.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="128"><figure><a class="product-photo" href="assets/p128.webp" target="_blank" rel="noopener noreferrer" aria-label="핀카 공식 패브릭 예시 사진 크게 보기"><img src="assets/p128.webp" alt="핀카 공식 패브릭 예시" width="145" height="235" loading="lazy" decoding="async"></a><figcaption>핀카 공식 패브릭 예시</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>침구·홈 패브릭</h3><p class="company">FINCA 핀카</p></div>
+    <p class="info">프로필에서 Layered Bed와 패턴 패브릭을 볼 수 있어요.</p><a class="item-link" href="https://finca.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="150"><figure><a class="product-photo" href="assets/p150.webp" target="_blank" rel="noopener noreferrer" aria-label="테이블 클락 사진 크게 보기"><img src="assets/p150.webp" alt="테이블 클락" width="696" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>테이블 클락</h3><p class="company">Arne Jacobsen 아르네 야콥센 · 디자인 표기</p></div>
+    <p class="info">영상에서 파란색 계열 테두리의 탁상시계를 소개해요. 정확한 시리즈와 제조사는 보이지 않아요.</p><a class="item-link" href="https://arnejacobsen.com/works/table-clock/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="153"><figure><a class="product-photo" href="assets/p153.webp" target="_blank" rel="noopener noreferrer" aria-label="Casper 베개 제품군 예시 사진 크게 보기"><img src="assets/p153.webp" alt="Casper 베개 제품군 예시" width="720" height="518" loading="lazy" decoding="async"></a><figcaption>Casper 베개 제품군 예시</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>베개</h3><p class="company">Casper 캐스퍼</p></div>
+    <p class="info">영상 자막에 브랜드와 베개가 적혀 있어요. 라인과 규격은 보이지 않아요.</p><a class="item-link" href="https://casper.com/collections/pillows" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card" data-item="184"><div class="product-copy"><div class="item-heading"><h3>리빙 브랜드 영상</h3><p class="company">ferm LIVING</p></div>
+    <p class="info">브랜드명이 보이는 영상 표지. 특정 모델은 확인할 수 없어요.</p><a class="item-link" href="https://fermliving.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="plants" data-category="식물·화분" aria-labelledby="plants-title">
     <div class="section-head"><h2 id="plants-title">식물·화분</h2><p class="count">8개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>마오리소포라 화분</h3><p class="company">당근 개인 판매 글</p></div>
-    <p class="price">58,000원</p><p class="info">화분을 포함한 높이 약 55cm로 판매 글에 표시됐어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>금속 톤 화분·화병</h3><p class="company">Q.E.D.</p></div>
-    <p class="info">실버·블루 톤 용기에 여러 식물을 심은 쇼룸 이미지. 개별 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Phylliroe Pot 64 Cotton Candy S</h3><p class="company">Q.E.D.</p></div>
-    <p class="price">개당 30,000원</p><p class="info">혼합 색상의 소형 화분. 제품 카드에 S-8, S-9, S-10, S-11 표기가 보여요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가드너가 고른 실내 식물 7종</h3><p class="company">자이라플랜트 전주</p></div>
-    <p class="info">쉐프렐라, 마오리소포라, 하트잎 쉐프렐라, 아랄리아, 만리향, 올리브나무, 구아바나무.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>키우기 쉬운 대형 실내 식물</h3><p class="company">유아이그라운드 YUAIGROUND</p></div>
-    <p class="info">드라세나 자바, 물푸레나무, 스테노카르푸스, 쉐프렐라, 휘커스 움베르타가 보이는 추천 영상.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>서천 식물 매장</h3><p class="company">티스투 Tistou</p></div>
-    <p class="info">판매처 프로필의 매장은 충남 서천군 판교면 판교리 264-4로 표시돼요. 캡처에는 목~월 10:00~17:00으로 적혀 있어요.</p><a class="item-link" href="https://m.tistou.co.kr/" rel="noreferrer">관련 페이지 · m.tistou.co.kr</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>보울팟 M</h3><p class="company">Way of Garden Things</p></div>
-    <p class="info">광택이 있는 파란색 그릇형 화분.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>유칼립투스 163cm</h3><p class="company">유아이그라운드 YUAIGROUND</p></div>
-    <p class="info">광주 지역 배달 가능으로 소개된 게시물. 높이 163cm.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="036"><figure><a class="product-photo" href="assets/p036.webp" target="_blank" rel="noopener noreferrer" aria-label="마오리소포라 화분 사진 크게 보기"><img src="assets/p036.webp" alt="마오리소포라 화분" width="502" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>마오리소포라 화분</h3><p class="company">당근 개인 판매 글</p></div>
+    <p class="price">58,000원</p><p class="info">화분을 포함한 높이 약 55cm로 판매 글에 표시됐어요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%A7%88%EC%98%A4%EB%A6%AC%EC%86%8C%ED%8F%AC%EB%9D%BC+%ED%99%94%EB%B6%84" target="_blank" rel="noopener noreferrer">비슷한 제품 검색</a></div></article>
+<article class="product-card has-photo" data-item="119"><figure><a class="product-photo" href="assets/p119.webp" target="_blank" rel="noopener noreferrer" aria-label="금속 톤 화분·화병 사진 크게 보기"><img src="assets/p119.webp" alt="금속 톤 화분·화병" width="415" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>금속 톤 화분·화병</h3><p class="company">Q.E.D.</p></div>
+    <p class="info">실버·블루 톤 용기에 여러 식물을 심은 쇼룸 이미지. 개별 모델명은 보이지 않아요.</p><a class="item-link" href="https://www.qedhome.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="142"><figure><a class="product-photo" href="assets/p142.webp" target="_blank" rel="noopener noreferrer" aria-label="Phylliroe Pot 64 Cotton Candy S 사진 크게 보기"><img src="assets/p142.webp" alt="Phylliroe Pot 64 Cotton Candy S" width="720" height="323" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Phylliroe Pot 64 Cotton Candy S</h3><p class="company">Q.E.D.</p></div>
+    <p class="price">개당 30,000원</p><p class="info">혼합 색상의 소형 화분. 제품 카드에 S-8, S-9, S-10, S-11 표기가 보여요.</p><a class="item-link" href="https://www.qedhome.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="159"><figure><a class="product-photo" href="assets/p159.webp" target="_blank" rel="noopener noreferrer" aria-label="가드너가 고른 실내 식물 7종 사진 크게 보기"><img src="assets/p159.webp" alt="가드너가 고른 실내 식물 7종" width="306" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가드너가 고른 실내 식물 7종</h3><p class="company">자이라플랜트 전주</p></div>
+    <p class="info">쉐프렐라, 마오리소포라, 하트잎 쉐프렐라, 아랄리아, 만리향, 올리브나무, 구아바나무.</p><a class="item-link" href="https://www.instagram.com/zayraplant_jeonju/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="185"><figure><a class="product-photo" href="assets/p185.webp" target="_blank" rel="noopener noreferrer" aria-label="키우기 쉬운 대형 실내 식물 사진 크게 보기"><img src="assets/p185.webp" alt="키우기 쉬운 대형 실내 식물" width="449" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>키우기 쉬운 대형 실내 식물</h3><p class="company">유아이그라운드 YUAIGROUND</p></div>
+    <p class="info">드라세나 자바, 물푸레나무, 스테노카르푸스, 쉐프렐라, 휘커스 움베르타가 보이는 추천 영상.</p><a class="item-link" href="https://smartstore.naver.com/yuai" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="197"><figure><a class="product-photo" href="assets/p197.webp" target="_blank" rel="noopener noreferrer" aria-label="티스투 판매 식물 예시 사진 크게 보기"><img src="assets/p197.webp" alt="티스투 판매 식물 예시" width="516" height="558" loading="lazy" decoding="async"></a><figcaption>티스투 판매 식물 예시</figcaption></figure><div class="product-copy"><div class="item-heading"><h3>서천 식물 매장</h3><p class="company">티스투 Tistou</p></div>
+    <p class="info">판매처 프로필의 매장은 충남 서천군 판교면 판교리 264-4로 표시돼요. 캡처에는 목~월 10:00~17:00으로 적혀 있어요.</p><a class="item-link" href="https://m.tistou.co.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="201"><figure><a class="product-photo" href="assets/p201.webp" target="_blank" rel="noopener noreferrer" aria-label="보울팟 M 사진 크게 보기"><img src="assets/p201.webp" alt="보울팟 M" width="596" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>보울팟 M</h3><p class="company">Way of Garden Things</p></div>
+    <p class="info">광택이 있는 파란색 그릇형 화분.</p><a class="item-link" href="https://www.instagram.com/way_of_garden.things/" target="_blank" rel="noopener noreferrer">공식 인스타그램</a></div></article>
+<article class="product-card has-photo" data-item="203"><figure><a class="product-photo" href="assets/p203.webp" target="_blank" rel="noopener noreferrer" aria-label="유칼립투스 163cm 사진 크게 보기"><img src="assets/p203.webp" alt="유칼립투스 163cm" width="237" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>유칼립투스 163cm</h3><p class="company">유아이그라운드 YUAIGROUND</p></div>
+    <p class="info">광주 지역 배달 가능으로 소개된 게시물. 높이 163cm.</p><a class="item-link" href="https://smartstore.naver.com/yuai" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="rooms" data-category="공간·배치 참고" aria-labelledby="rooms-title">
-    <div class="section-head"><h2 id="rooms-title">공간·배치 참고</h2><p class="count">19개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>거실 가운데 책장으로 공간 나누기</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">3D 배치도와 실제 거실 사례. 소파 뒤로 책장과 테이블을 배치한 예예요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>러그를 더한 다이닝 공간</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
-    <p class="info">테이블과 의자 아래 밝은 러그를 추가한 후기. 러그 제조사는 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>24평 거실의 소파·조명 배치</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">거실 전체와 소품 태그가 보이는 집들이 캡처. 개별 제품명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>TV 없는 신혼집 거실</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">가구와 의자, 화분으로 꾸민 거실 집들이 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 가구와 그림이 있는 거실</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">낮은 목재 테이블, 포스터, 오픈 선반과 스탠드를 조합한 따뜻한 톤의 거실.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>여러 포인트 조명을 켠 거실</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">원형 러그와 낮은 소파, 여러 높이의 조명을 둔 거실 참고.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>70년대 이탈리안 모던 거실</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">오렌지색 조명, 낮은 목재 수납장, 진한 녹색의 볼륨감 있는 모듈 소파, 꽉 채운 책장 구성. 개별 제품명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>낮은 목재 테이블 위 오디오와 체스판</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">목재 테이블에 소형 오디오, 체스판과 화병을 올린 스타일링. 업체명이나 모델은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>곡선형 원목 가구·소품 이미지</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">곡선형 선반·테이블, 밝은 패브릭과 목재 소품을 보여주는 프로필 그리드.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>큰 창 앞의 라운지체어와 플로어 램프</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">따뜻한 색상의 라운지체어, 검정 의자, 휘어진 암의 플로어 램프를 창 앞에 배치했어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>종이구 펜던트가 있는 홈카페</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">둥근 종이 갓 조명과 원형 테이블, 선반에 커피 도구를 둔 다이닝 공간.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>패턴 바닥과 포인트 컬러가 있는 거실</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">목재 진열장, 대형 아치 조명, 노란색 좌석과 컬러 아트워크 조합.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>창가 데스크와 패브릭 블라인드</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">얇은 직물 블라인드, 라이트 스탠드와 책상을 역광이 드는 창가에 배치한 사진.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>금속 프레임 테이블이 있는 키친</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">목재 하부장, 금속 프레임 테이블과 의자, 밝은색 갓을 조합한 주방.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>같은 공간의 낮·밤 조명 비교</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">‘12 hours apart, same spaces’ 시리즈. 종이구 펜던트, 같은 가구를 달리 보이게 하는 조명, 스트라이프 러그, 색상 포인트가 있는 거실·서재.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 마감과 패턴 타일을 조합한 집</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">현관 타일, 펜던트가 달린 주방, 거울 앞 목재 수납, 아치형 출입구가 보이는 사진 모음. 개별 가구의 업체명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>밝은 벽과 어두운 가구를 조합한 거실</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">거실 애프터 영상. 진한 소파와 서랍장, 낮은 커피 테이블, 원형 조명.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>목재 베이스의 주방·거실·서재</h3><p class="company">공간·제품 참고</p></div>
-    <p class="info">목재 하부장과 패널, 긴 식탁 또는 아일랜드, 창가의 맞춤형 책상, 밝은 간접 조명을 조합한 사례.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>낮은 목재 장식장 위 북·조명 스타일링</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">오픈 선반과 책, 화분, 검은 버섯 모양 테이블 램프가 보이는 배치 사례.</p>
-  </article></div>
+    <div class="section-head"><h2 id="rooms-title">공간·배치 참고</h2><p class="count">17개</p></div>
+    <div class="cards"><article class="product-card has-photo" data-item="050"><figure><a class="product-photo" href="assets/p050.webp" target="_blank" rel="noopener noreferrer" aria-label="거실 가운데 책장으로 공간 나누기 사진 크게 보기"><img src="assets/p050.webp" alt="거실 가운데 책장으로 공간 나누기" width="334" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>거실 가운데 책장으로 공간 나누기</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">3D 배치도와 실제 거실 사례. 책장과 테이블로 거실을 구획한 예예요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EA%B1%B0%EC%8B%A4+%EA%B0%80%EC%9A%B4%EB%8D%B0+%EC%B1%85%EC%9E%A5%EC%9C%BC%EB%A1%9C+%EA%B3%B5%EA%B0%84+%EB%82%98%EB%88%84%EA%B8%B0" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="060"><figure><a class="product-photo" href="assets/p060.webp" target="_blank" rel="noopener noreferrer" aria-label="러그를 더한 다이닝 공간 사진 크게 보기"><img src="assets/p060.webp" alt="러그를 더한 다이닝 공간" width="360" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>러그를 더한 다이닝 공간</h3><p class="company">키코디자인 KIKO DESIGN</p></div>
+    <p class="info">테이블과 의자 아래 밝은 러그를 추가한 후기. 러그 제조사는 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%9F%AC%EA%B7%B8%EB%A5%BC+%EB%8D%94%ED%95%9C+%EB%8B%A4%EC%9D%B4%EB%8B%9D+%EA%B3%B5%EA%B0%84" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+
+<article class="product-card has-photo" data-item="070"><figure><a class="product-photo" href="assets/p070.webp" target="_blank" rel="noopener noreferrer" aria-label="TV 없는 신혼집 거실 사진 크게 보기"><img src="assets/p070.webp" alt="TV 없는 신혼집 거실" width="720" height="504" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>TV 없는 신혼집 거실</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">가구와 의자, 화분으로 꾸민 거실 집들이 사례.</p><a class="item-link" href="https://search.naver.com/search.naver?query=TV+%EC%97%86%EB%8A%94+%EC%8B%A0%ED%98%BC%EC%A7%91+%EA%B1%B0%EC%8B%A4" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="072"><figure><a class="product-photo" href="assets/p072.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 가구와 그림이 있는 거실 사진 크게 보기"><img src="assets/p072.webp" alt="목재 가구와 그림이 있는 거실" width="452" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 가구와 그림이 있는 거실</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">낮은 목재 테이블, 포스터, 오픈 선반과 스탠드를 조합한 따뜻한 톤의 거실.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%AA%A9%EC%9E%AC+%EA%B0%80%EA%B5%AC%EC%99%80+%EA%B7%B8%EB%A6%BC%EC%9D%B4+%EC%9E%88%EB%8A%94+%EA%B1%B0%EC%8B%A4" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="074"><figure><a class="product-photo" href="assets/p074.webp" target="_blank" rel="noopener noreferrer" aria-label="여러 포인트 조명을 켠 거실 사진 크게 보기"><img src="assets/p074.webp" alt="여러 포인트 조명을 켠 거실" width="720" height="504" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>여러 포인트 조명을 켠 거실</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">원형 러그와 여러 높이의 조명을 둔 거실 참고.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%97%AC%EB%9F%AC+%ED%8F%AC%EC%9D%B8%ED%8A%B8+%EC%A1%B0%EB%AA%85%EC%9D%84+%EC%BC%A0+%EA%B1%B0%EC%8B%A4" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="077"><figure><a class="product-photo" href="assets/p077.webp" target="_blank" rel="noopener noreferrer" aria-label="70년대 이탈리안 모던 거실 사진 크게 보기"><img src="assets/p077.webp" alt="70년대 이탈리안 모던 거실" width="512" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>70년대 이탈리안 모던 거실</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">오렌지색 조명, 낮은 목재 수납장, 꽉 채운 책장 구성. 개별 제품명은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=70%EB%85%84%EB%8C%80+%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%88+%EB%AA%A8%EB%8D%98+%EA%B1%B0%EC%8B%A4" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="158"><figure><a class="product-photo" href="assets/p158.webp" target="_blank" rel="noopener noreferrer" aria-label="낮은 목재 테이블 위 오디오와 체스판 사진 크게 보기"><img src="assets/p158.webp" alt="낮은 목재 테이블 위 오디오와 체스판" width="567" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>낮은 목재 테이블 위 오디오와 체스판</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">목재 테이블에 소형 오디오, 체스판과 화병을 올린 스타일링. 업체명이나 모델은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%82%AE%EC%9D%80+%EB%AA%A9%EC%9E%AC+%ED%85%8C%EC%9D%B4%EB%B8%94+%EC%9C%84+%EC%98%A4%EB%94%94%EC%98%A4%EC%99%80+%EC%B2%B4%EC%8A%A4%ED%8C%90" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="180"><figure><a class="product-photo" href="assets/p180.webp" target="_blank" rel="noopener noreferrer" aria-label="곡선형 원목 가구·소품 이미지 사진 크게 보기"><img src="assets/p180.webp" alt="곡선형 원목 가구·소품 이미지" width="720" height="211" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>곡선형 원목 가구·소품 이미지</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">곡선형 선반·테이블, 밝은 패브릭과 목재 소품을 보여주는 프로필 그리드.</p><a class="item-link" href="https://www.villarecord.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="187"><figure><a class="product-photo" href="assets/p187.webp" target="_blank" rel="noopener noreferrer" aria-label="큰 창 앞의 라운지체어와 플로어 램프 사진 크게 보기"><img src="assets/p187.webp" alt="큰 창 앞의 라운지체어와 플로어 램프" width="350" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>큰 창 앞의 라운지체어와 플로어 램프</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">따뜻한 색상의 라운지체어, 검정 의자, 휘어진 암의 플로어 램프를 창 앞에 배치했어요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%ED%81%B0+%EC%B0%BD+%EC%95%9E%EC%9D%98+%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%B2%B4%EC%96%B4%EC%99%80+%ED%94%8C%EB%A1%9C%EC%96%B4+%EB%9E%A8%ED%94%84" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="188"><figure><a class="product-photo" href="assets/p188.webp" target="_blank" rel="noopener noreferrer" aria-label="종이구 펜던트가 있는 홈카페 사진 크게 보기"><img src="assets/p188.webp" alt="종이구 펜던트가 있는 홈카페" width="350" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>종이구 펜던트가 있는 홈카페</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">둥근 종이 갓 조명과 원형 테이블, 선반에 커피 도구를 둔 다이닝 공간.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%A2%85%EC%9D%B4%EA%B5%AC+%ED%8E%9C%EB%8D%98%ED%8A%B8%EA%B0%80+%EC%9E%88%EB%8A%94+%ED%99%88%EC%B9%B4%ED%8E%98" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="189"><figure><a class="product-photo" href="assets/p189.webp" target="_blank" rel="noopener noreferrer" aria-label="패턴 바닥과 포인트 컬러가 있는 거실 사진 크게 보기"><img src="assets/p189.webp" alt="패턴 바닥과 포인트 컬러가 있는 거실" width="346" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>패턴 바닥과 포인트 컬러가 있는 거실</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">목재 진열장, 대형 아치 조명, 노란색 좌석과 컬러 아트워크 조합.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%ED%8C%A8%ED%84%B4+%EB%B0%94%EB%8B%A5%EA%B3%BC+%ED%8F%AC%EC%9D%B8%ED%8A%B8+%EC%BB%AC%EB%9F%AC%EA%B0%80+%EC%9E%88%EB%8A%94+%EA%B1%B0%EC%8B%A4" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="190"><figure><a class="product-photo" href="assets/p190.webp" target="_blank" rel="noopener noreferrer" aria-label="창가 데스크와 패브릭 블라인드 사진 크게 보기"><img src="assets/p190.webp" alt="창가 데스크와 패브릭 블라인드" width="374" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>창가 데스크와 패브릭 블라인드</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">얇은 직물 블라인드, 라이트 스탠드와 책상을 역광이 드는 창가에 배치한 사진.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%B0%BD%EA%B0%80+%EB%8D%B0%EC%8A%A4%ED%81%AC%EC%99%80+%ED%8C%A8%EB%B8%8C%EB%A6%AD+%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="191"><figure><a class="product-photo" href="assets/p191.webp" target="_blank" rel="noopener noreferrer" aria-label="금속 프레임 테이블이 있는 키친 사진 크게 보기"><img src="assets/p191.webp" alt="금속 프레임 테이블이 있는 키친" width="391" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>금속 프레임 테이블이 있는 키친</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">목재 하부장, 금속 프레임 테이블과 의자, 밝은색 갓을 조합한 주방.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EA%B8%88%EC%86%8D+%ED%94%84%EB%A0%88%EC%9E%84+%ED%85%8C%EC%9D%B4%EB%B8%94%EC%9D%B4+%EC%9E%88%EB%8A%94+%ED%82%A4%EC%B9%9C" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="205"><figure><a class="product-photo" href="assets/p205.webp" target="_blank" rel="noopener noreferrer" aria-label="같은 공간의 낮·밤 조명 비교 사진 크게 보기"><img src="assets/p205.webp" alt="같은 공간의 낮·밤 조명 비교" width="415" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>같은 공간의 낮·밤 조명 비교</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">‘12 hours apart, same spaces’ 시리즈. 종이구 펜던트, 같은 가구를 달리 보이게 하는 조명, 스트라이프 러그, 색상 포인트가 있는 거실·서재.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EA%B0%99%EC%9D%80+%EA%B3%B5%EA%B0%84%EC%9D%98+%EB%82%AE%C2%B7%EB%B0%A4+%EC%A1%B0%EB%AA%85+%EB%B9%84%EA%B5%90" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="206"><figure><a class="product-photo" href="assets/p206.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 마감과 패턴 타일을 조합한 집 사진 크게 보기"><img src="assets/p206.webp" alt="목재 마감과 패턴 타일을 조합한 집" width="492" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 마감과 패턴 타일을 조합한 집</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">현관 타일, 펜던트가 달린 주방, 거울 앞 목재 수납, 아치형 출입구가 보이는 사진 모음. 개별 가구의 업체명은 보이지 않아요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%AA%A9%EC%9E%AC+%EB%A7%88%EA%B0%90%EA%B3%BC+%ED%8C%A8%ED%84%B4+%ED%83%80%EC%9D%BC%EC%9D%84+%EC%A1%B0%ED%95%A9%ED%95%9C+%EC%A7%91" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+
+<article class="product-card has-photo" data-item="208"><figure><a class="product-photo" href="assets/p208.webp" target="_blank" rel="noopener noreferrer" aria-label="목재 베이스의 주방·거실·서재 사진 크게 보기"><img src="assets/p208.webp" alt="목재 베이스의 주방·거실·서재" width="384" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>목재 베이스의 주방·거실·서재</h3><p class="company">공간·제품 참고</p></div>
+    <p class="info">목재 하부장과 패널, 긴 식탁 또는 아일랜드, 창가의 맞춤형 책상, 밝은 간접 조명을 조합한 사례.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%AA%A9%EC%9E%AC+%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98+%EC%A3%BC%EB%B0%A9%C2%B7%EA%B1%B0%EC%8B%A4%C2%B7%EC%84%9C%EC%9E%AC" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article>
+<article class="product-card has-photo" data-item="210"><figure><a class="product-photo" href="assets/p210.webp" target="_blank" rel="noopener noreferrer" aria-label="낮은 목재 장식장 위 북·조명 스타일링 사진 크게 보기"><img src="assets/p210.webp" alt="낮은 목재 장식장 위 북·조명 스타일링" width="503" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>낮은 목재 장식장 위 북·조명 스타일링</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">오픈 선반과 책, 화분, 검은 버섯 모양 테이블 램프가 보이는 배치 사례.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EB%82%AE%EC%9D%80+%EB%AA%A9%EC%9E%AC+%EC%9E%A5%EC%8B%9D%EC%9E%A5+%EC%9C%84+%EB%B6%81%C2%B7%EC%A1%B0%EB%AA%85+%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81" target="_blank" rel="noopener noreferrer">비슷한 공간 검색</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="tech" data-category="전자·오디오·촬영" aria-labelledby="tech-title">
     <div class="section-head"><h2 id="tech-title">전자·오디오·촬영</h2><p class="count">6개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>R-165C 차량용 스피커</h3><p class="company">Focal 포칼</p></div>
-    <p class="price">검색 화면 최저 180,000원</p><p class="info">감도 91dB, 우퍼 6인치, 4Ω 및 최대 120W로 표시된 가격비교 결과.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Aria K2 926</h3><p class="company">Focal 포칼</p></div>
-    <p class="price">검색 화면 최저 3,899,970원</p><p class="info">플로어스탠딩 3웨이 스피커. 화면에 91.5dB, 8Ω 표기.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>MC Mini 촬영용 LED 패널</h3><p class="company">Aputure 어퓨처</p></div>
-    <p class="info">색온도를 조절하는 휴대용 LED. 공식 자료 기준 5W, 3,200~6,500K.</p><a class="item-link" href="https://help.aputure.com/en/mc-mini/technical-specifications" rel="noreferrer">관련 페이지 · help.aputure.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Retro 35 충전기</h3><p class="company">Shargeek / SHARGE</p></div>
-    <p class="info">레트로 컴퓨터 모양의 35W GaN 충전기.</p><a class="item-link" href="https://my.sharge.com/products/shargeek-retro-35-gan-charger" rel="noreferrer">관련 페이지 · my.sharge.com</a>
-  </article>
-<article>
-    <div class="item-heading"><h3>Travel Tripod로 소개된 접이식 삼각대</h3><p class="company">Peak Design 픽디자인</p></div>
-    <p class="info">브랜드의 첫 삼각대로 소개됐어요. 알루미늄·카본 등 소재 옵션은 캡처에서 확인이 어려워요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>차량용 트위터</h3><p class="company">Focal 포칼 · 부산 카오디오 검색 결과</p></div>
-    <p class="price">검색 화면 최저 460,000원</p><p class="info">품번 표기는 없고 감도 92dB, 3.5Ω, 무료 배송이 표시돼요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="130"><figure><a class="product-photo" href="assets/p130.webp" target="_blank" rel="noopener noreferrer" aria-label="R-165C 차량용 스피커 사진 크게 보기"><img src="assets/p130.webp" alt="R-165C 차량용 스피커" width="389" height="537" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>R-165C 차량용 스피커</h3><p class="company">Focal 포칼</p></div>
+    <p class="price">검색 화면 최저 180,000원</p><p class="info">감도 91dB, 우퍼 6인치, 4Ω 및 최대 120W로 표시된 가격비교 결과.</p><a class="item-link" href="https://caraudiosklepy.pl/focal-r-165c-glosniki-samochodowe-p2055" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article>
+<article class="product-card has-photo" data-item="131"><figure><a class="product-photo" href="assets/p131.webp" target="_blank" rel="noopener noreferrer" aria-label="Aria K2 926 사진 크게 보기"><img src="assets/p131.webp" alt="Aria K2 926" width="389" height="511" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Aria K2 926</h3><p class="company">Focal 포칼</p></div>
+    <p class="price">검색 화면 최저 3,899,970원</p><p class="info">플로어스탠딩 3웨이 스피커. 화면에 91.5dB, 8Ω 표기.</p><a class="item-link" href="https://www.focal.com/products/aria-926-k2" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="151"><figure><a class="product-photo" href="assets/p151.webp" target="_blank" rel="noopener noreferrer" aria-label="MC Mini 촬영용 LED 패널 사진 크게 보기"><img src="assets/p151.webp" alt="MC Mini 촬영용 LED 패널" width="720" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>MC Mini 촬영용 LED 패널</h3><p class="company">Aputure 어퓨처</p></div>
+    <p class="info">색온도를 조절하는 휴대용 LED. 공식 자료 기준 5W, 3,200~6,500K.</p><a class="item-link" href="https://help.aputure.com/en/mc-mini/technical-specifications" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="152"><figure><a class="product-photo" href="assets/p152.webp" target="_blank" rel="noopener noreferrer" aria-label="Retro 35 충전기 사진 크게 보기"><img src="assets/p152.webp" alt="Retro 35 충전기" width="683" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Retro 35 충전기</h3><p class="company">Shargeek / SHARGE</p></div>
+    <p class="info">레트로 컴퓨터 모양의 35W GaN 충전기.</p><a class="item-link" href="https://my.sharge.com/products/shargeek-retro-35-gan-charger" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="154"><figure><a class="product-photo" href="assets/p154.webp" target="_blank" rel="noopener noreferrer" aria-label="Travel Tripod로 소개된 접이식 삼각대 사진 크게 보기"><img src="assets/p154.webp" alt="Travel Tripod로 소개된 접이식 삼각대" width="567" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Travel Tripod로 소개된 접이식 삼각대</h3><p class="company">Peak Design 픽디자인</p></div>
+    <p class="info">브랜드의 첫 삼각대로 소개됐어요. 알루미늄·카본 등 소재 옵션은 캡처에서 확인이 어려워요.</p><a class="item-link" href="https://www.peakdesign.com/products/travel-tripod" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="224"><figure><a class="product-photo" href="assets/p224.webp" target="_blank" rel="noopener noreferrer" aria-label="차량용 트위터 사진 크게 보기"><img src="assets/p224.webp" alt="차량용 트위터" width="378" height="409" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>차량용 트위터</h3><p class="company">Focal 포칼 · 부산 카오디오 검색 결과</p></div>
+    <p class="price">검색 화면 최저 460,000원</p><p class="info">품번 표기는 없고 감도 92dB, 3.5Ω, 무료 배송이 표시돼요.</p><a class="item-link" href="https://www.focal.com/ko/catalog/car-audio" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="fashion" data-category="패션·가방" aria-labelledby="fashion-title">
     <div class="section-head"><h2 id="fashion-title">패션·가방</h2><p class="count">7개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>미니멀 의류 쇼핑몰</h3><p class="company">MMMC</p></div>
-    <p class="info">미니멀 의류와 캐주얼 코디를 소개하는 화면. 정확한 품번은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>이지 핀턱 코튼 팬츠·브레드 레더 크로스백·린넨 스트라이프 셔츠</h3><p class="company">엠아이민 MIMIN</p></div>
-    <p class="price">팬츠 32,000원 · 가방 29,000원 · 셔츠 47,000원</p><p class="info">같은 영상에 데님 반바지 43,000원도 보여요. 반바지의 상세 상품명은 자막에 가려져 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>가방 착용 참고</h3><p class="company">Find Kapoor 파인드카푸어</p></div>
-    <p class="info">의류와 함께 코디한 핸드백 영상. 품번은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Time Tote Bag · Small</h3><p class="company">Mondemonde 몽드몽드</p></div>
-    <p class="price">스몰 174,400원 · 일반형 206,400원</p><p class="info">프리오더 화면에서 두 크기 모두 3색으로 안내돼요. 캡처 정상가는 스몰 218,000원, 일반형 258,000원이에요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>숄더백 착용·색상 참고</h3><p class="company">M’as-tu-vu</p></div>
-    <p class="info">가방 색상 두 가지를 소개한 영상 캡처. 모델명은 보이지 않아요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Sac Petit Jardin</h3><p class="company">LEMEME 르메메</p></div>
-    <p class="price">298,000원</p><p class="info">단독 상품 표기, 3색.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>겨울 코디용 가방</h3><p class="company">SHACLARA</p></div>
-    <p class="info">영상에서 검정 토트형 가방을 소개해요. 상품명과 가격은 보이지 않아요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="008"><figure><a class="product-photo" href="assets/p008.webp" target="_blank" rel="noopener noreferrer" aria-label="미니멀 의류 쇼핑몰 사진 크게 보기"><img src="assets/p008.webp" alt="미니멀 의류 쇼핑몰" width="261" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>미니멀 의류 쇼핑몰</h3><p class="company">MMMC</p></div>
+    <p class="info">미니멀 의류와 캐주얼 코디를 소개하는 화면. 정확한 품번은 보이지 않아요.</p><a class="item-link" href="https://www.mmmc.kr/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="009"><figure><a class="product-photo" href="assets/p009.webp" target="_blank" rel="noopener noreferrer" aria-label="이지 핀턱 코튼 팬츠·브레드 레더 크로스백·린넨 스트라이프 셔츠 사진 크게 보기"><img src="assets/p009.webp" alt="이지 핀턱 코튼 팬츠·브레드 레더 크로스백·린넨 스트라이프 셔츠" width="720" height="336" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>이지 핀턱 코튼 팬츠·브레드 레더 크로스백·린넨 스트라이프 셔츠</h3><p class="company">엠아이민 MIMIN</p></div>
+    <p class="price">팬츠 32,000원 · 가방 29,000원 · 셔츠 47,000원</p><p class="info">같은 영상에 데님 반바지 43,000원도 보여요. 반바지의 상세 상품명은 자막에 가려져 있어요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=%EC%97%A0%EC%95%84%EC%9D%B4%EB%AF%BC+MIMIN+%EC%9D%B4%EC%A7%80+%ED%95%80%ED%84%B1+%EC%BD%94%ED%8A%BC+%ED%8C%AC%EC%B8%A0%C2%B7%EB%B8%8C%EB%A0%88%EB%93%9C+%EB%A0%88%EB%8D%94+%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B0%B1%C2%B7%EB%A6%B0%EB%84%A8+%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84+%EC%85%94%EC%B8%A0" target="_blank" rel="noopener noreferrer">업체·제품명으로 검색</a></div></article>
+<article class="product-card has-photo" data-item="027"><figure><a class="product-photo" href="assets/p027.webp" target="_blank" rel="noopener noreferrer" aria-label="가방 착용 참고 사진 크게 보기"><img src="assets/p027.webp" alt="가방 착용 참고" width="720" height="322" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>가방 착용 참고</h3><p class="company">Find Kapoor 파인드카푸어</p></div>
+    <p class="info">의류와 함께 코디한 핸드백 영상. 품번은 보이지 않아요.</p><a class="item-link" href="https://www.findkapoor.com/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="028"><figure><a class="product-photo" href="assets/p028.webp" target="_blank" rel="noopener noreferrer" aria-label="Time Tote Bag · Small 사진 크게 보기"><img src="assets/p028.webp" alt="Time Tote Bag · Small" width="720" height="359" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Time Tote Bag · Small</h3><p class="company">Mondemonde 몽드몽드</p></div>
+    <p class="price">스몰 174,400원 · 일반형 206,400원</p><p class="info">프리오더 화면에서 두 크기 모두 3색으로 안내돼요. 캡처 정상가는 스몰 218,000원, 일반형 258,000원이에요.</p><a class="item-link" href="https://mondemonde.com/category/time/92/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="029"><figure><a class="product-photo" href="assets/p029.webp" target="_blank" rel="noopener noreferrer" aria-label="숄더백 착용·색상 참고 사진 크게 보기"><img src="assets/p029.webp" alt="숄더백 착용·색상 참고" width="720" height="565" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>숄더백 착용·색상 참고</h3><p class="company">M’as-tu-vu</p></div>
+    <p class="info">가방 색상 두 가지를 소개한 영상 캡처. 모델명은 보이지 않아요.</p><a class="item-link" href="https://m.studiomastuvu.com/category/bags/53/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="030"><figure><a class="product-photo" href="assets/p030.webp" target="_blank" rel="noopener noreferrer" aria-label="Sac Petit Jardin 사진 크게 보기"><img src="assets/p030.webp" alt="Sac Petit Jardin" width="407" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Sac Petit Jardin</h3><p class="company">LEMEME 르메메</p></div>
+    <p class="price">298,000원</p><p class="info">단독 상품 표기, 3색.</p><a class="item-link" href="https://lememe.jp/products/sac-petit-jardin" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="031"><figure><a class="product-photo" href="assets/p031.webp" target="_blank" rel="noopener noreferrer" aria-label="겨울 코디용 가방 사진 크게 보기"><img src="assets/p031.webp" alt="겨울 코디용 가방" width="434" height="578" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>겨울 코디용 가방</h3><p class="company">SHACLARA</p></div>
+    <p class="info">영상에서 검정 토트형 가방을 소개해요. 상품명과 가격은 보이지 않아요.</p><a class="item-link" href="https://www.shaclara.com/shop/shopbrand.html?type=Y&amp;xcode=008" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="tools" data-category="공구·문구" aria-labelledby="tools-title">
     <div class="section-head"><h2 id="tools-title">공구·문구</h2><p class="count">3개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>델리툴즈 휴대용 줄자</h3><p class="company">델리툴즈코리아</p></div>
-    <p class="price">5m 6,400원·5,500원 / 3m 4,400원</p><p class="info">5m 논슬립 HT8519Y/CY/LY, 5m 스틸 DL3797Y, 3m 미니 HT8316/C/L 순. 델리툴즈코리아 판매 화면 배송비는 각 3,000원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>빈티지 스테이플러 10호침</h3><p class="company">PENCO 펜코 · 판매처 올드시티, kikizi</p></div>
-    <p class="price">올드시티 20,500원 · kikizi 19,800원</p><p class="info">올드시티 화면에는 실버 옵션과 개인 할인가 18,500원, 배송 3,000원이 표시돼요. kikizi 배송 3,500원.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>자동 분무기</h3><p class="company">GLORIA 글로리아</p></div>
-    <p class="info">파란색 헤드와 노란색 용기의 분무기. 영상에서 자동 분무 기능을 보여줘요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="056"><figure><a class="product-photo" href="assets/p056.webp" target="_blank" rel="noopener noreferrer" aria-label="델리툴즈 휴대용 줄자 사진 크게 보기"><img src="assets/p056.webp" alt="델리툴즈 휴대용 줄자" width="331" height="281" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>델리툴즈 휴대용 줄자</h3><p class="company">델리툴즈코리아</p></div>
+    <p class="price">5m 6,400원·5,500원 / 3m 4,400원</p><p class="info">5m 논슬립 HT8519Y/CY/LY, 5m 스틸 DL3797Y, 3m 미니 HT8316/C/L 순. 델리툴즈코리아 판매 화면 배송비는 각 3,000원.</p><a class="item-link" href="https://www.delitoolsglobal.com/products/tape-measure/" target="_blank" rel="noopener noreferrer">브랜드 사이트</a></div></article>
+<article class="product-card has-photo" data-item="057"><figure><a class="product-photo" href="assets/p057.webp" target="_blank" rel="noopener noreferrer" aria-label="빈티지 스테이플러 10호침 사진 크게 보기"><img src="assets/p057.webp" alt="빈티지 스테이플러 10호침" width="389" height="333" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>빈티지 스테이플러 10호침</h3><p class="company">PENCO 펜코 · 판매처 올드시티, kikizi</p></div>
+    <p class="price">올드시티 20,500원 · kikizi 19,800원</p><p class="info">올드시티 화면에는 실버 옵션과 개인 할인가 18,500원, 배송 3,000원이 표시돼요. kikizi 배송 3,500원.</p><a class="item-link" href="https://www.hightide.co.jp/c/feature/deskitem/item-dp178" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="155"><figure><a class="product-photo" href="assets/p155.webp" target="_blank" rel="noopener noreferrer" aria-label="자동 분무기 사진 크게 보기"><img src="assets/p155.webp" alt="자동 분무기" width="543" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>자동 분무기</h3><p class="company">GLORIA 글로리아</p></div>
+    <p class="info">파란색 헤드와 노란색 용기의 분무기. 영상에서 자동 분무 기능을 보여줘요.</p><a class="item-link" href="https://www.gloriagarten.de/en/home-and-garden/sprayers/hand-sprayers/product/autopump-mini/sku/000950.0000/?cHash=7261184f9a640023d959c6c5c8a194ec" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="food" data-category="식품" aria-labelledby="food-title">
     <div class="section-head"><h2 id="food-title">식품</h2><p class="count">4개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>냉동치킨 비교 영상</h3><p class="company">CJ 고메 · 애슐리 · 빕스 · 마니커 등</p></div>
-    <p class="info">영상 자막의 시식 순위는 1위 CJ 고메, 2위 애슐리, 3위 빕스, 4위 마니커 바사삭, 5위 노브랜드, 6위 사세예요. 제품군 탐색에 참고할 수 있어요.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>마르텔리 푸실리</h3><p class="company">Martelli</p></div>
-    <p class="info">노란 포장이 보이는 듀럼밀 파스타. 파스타 면 브랜드 추천 영상.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>스파게티 500g</h3><p class="company">Rustichella d’Abruzzo</p></div>
-    <p class="info">듀럼 세몰리나, 브론즈 다이 추출 표기. 포장에 조리 9~11분.</p>
-  </article>
-<article>
-    <div class="item-heading"><h3>Calamarata di Gragnano</h3><p class="company">Pastificio dei Campi</p></div>
-    <p class="info">그라냐노 칼라마라타 파스타. 포장과 영상 자막에 브랜드가 보여요.</p>
-  </article></div>
+    <div class="cards"><article class="product-card" data-item="032"><div class="product-copy"><div class="item-heading"><h3>냉동치킨 비교 영상</h3><p class="company">CJ 고메 · 애슐리 · 빕스 · 마니커 등</p></div>
+    <p class="info">영상 자막의 시식 순위는 1위 CJ 고메, 2위 애슐리, 3위 빕스, 4위 마니커 바사삭, 5위 노브랜드, 6위 사세예요. 제품군 탐색에 참고할 수 있어요.</p><a class="item-link" href="https://search.naver.com/search.naver?query=CJ+%EA%B3%A0%EB%A9%94+%EB%83%89%EB%8F%99%EC%B9%98%ED%82%A8+%EB%B9%84%EA%B5%90+%EC%98%81%EC%83%81" target="_blank" rel="noopener noreferrer">업체·제품명으로 검색</a></div></article>
+<article class="product-card has-photo" data-item="143"><figure><a class="product-photo" href="assets/p143.webp" target="_blank" rel="noopener noreferrer" aria-label="마르텔리 푸실리 사진 크게 보기"><img src="assets/p143.webp" alt="마르텔리 푸실리" width="387" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>마르텔리 푸실리</h3><p class="company">Martelli</p></div>
+    <p class="info">노란 포장이 보이는 듀럼밀 파스타. 파스타 면 브랜드 추천 영상.</p><a class="item-link" href="https://www.famigliamartelli.it/en/our-pasta.php" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="144"><figure><a class="product-photo" href="assets/p144.webp" target="_blank" rel="noopener noreferrer" aria-label="스파게티 500g 사진 크게 보기"><img src="assets/p144.webp" alt="스파게티 500g" width="386" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>스파게티 500g</h3><p class="company">Rustichella d’Abruzzo</p></div>
+    <p class="info">듀럼 세몰리나, 브론즈 다이 추출 표기. 포장에 조리 9~11분.</p><a class="item-link" href="https://casarustichella.com/it/prodotto/spaghetti-500g/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article>
+<article class="product-card has-photo" data-item="145"><figure><a class="product-photo" href="assets/p145.webp" target="_blank" rel="noopener noreferrer" aria-label="Calamarata di Gragnano 사진 크게 보기"><img src="assets/p145.webp" alt="Calamarata di Gragnano" width="431" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>Calamarata di Gragnano</h3><p class="company">Pastificio dei Campi</p></div>
+    <p class="info">그라냐노 칼라마라타 파스타. 포장과 영상 자막에 브랜드가 보여요.</p><a class="item-link" href="https://pastificiodeicampi.it/prodotto/calamarata-di-gragnano/" target="_blank" rel="noopener noreferrer">공식 제품 페이지</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section>
 <section id="leisure" data-category="취미·여가" aria-labelledby="leisure-title">
     <div class="section-head"><h2 id="leisure-title">취미·여가</h2><p class="count">1개</p></div>
-    <div class="cards"><article>
-    <div class="item-heading"><h3>고스트 보드게임</h3><p class="company">사진에서 확인 안 됨</p></div>
-    <p class="info">두 사람이 즐기는 보드게임 추천 영상. 상자에 ‘고스트’, 작가 이름 Alex Randolph가 보입니다.</p>
-  </article></div>
+    <div class="cards"><article class="product-card has-photo" data-item="003"><figure><a class="product-photo" href="assets/p003.webp" target="_blank" rel="noopener noreferrer" aria-label="고스트 보드게임 사진 크게 보기"><img src="assets/p003.webp" alt="고스트 보드게임" width="533" height="600" loading="lazy" decoding="async"></a></figure><div class="product-copy"><div class="item-heading"><h3>고스트 보드게임</h3><p class="company">사진에서 확인 안 됨</p></div>
+    <p class="info">두 사람이 즐기는 보드게임 추천 영상. 상자에 ‘고스트’, 작가 이름 Alex Randolph가 보입니다.</p><a class="item-link" href="https://www.yes24.com/product/goods/7195370" target="_blank" rel="noopener noreferrer">판매처 상품</a></div></article></div>
     <a class="back" href="#top">목록 위로</a>
   </section></div>
-  <footer>2026년 12월 정리 · 화면에 표시된 가격과 배송 조건을 기록했어요.</footer>
+  <footer>상품 페이지와 업체·판매처를 확인해 연결했어요. 정확한 상품을 확인하기 어려운 경우에는 검색 링크를 달았어요.</footer>
 </main>
 <script>
 const search = document.querySelector('.search');
